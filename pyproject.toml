@@ -67,6 +67,8 @@ select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
 [tool.ruff.lint.per-file-ignores]
 # One HTML element per line is easier to check than an element cut in three.
 "tools/page.py" = ["E501"]
+# Coordinates and captions are read as one unit, so they stay on one line.
+"tools/build_docs.py" = ["E501"]
 # The task runner checks the version itself, because it runs before anything is installed.
 "tasks.py" = ["UP036"]
 

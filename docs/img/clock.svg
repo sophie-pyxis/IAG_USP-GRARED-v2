@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 496" width="760" role="img" aria-labelledby="clock-t clock-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="clock-t">A wrong clock costs 0.147 mGal, more than no tide correction at all (0.067 mGal)</title>
+<desc id="clock-d">The tide correction at the base goes from about minus 0.05 to plus 0.11 mGal on 12 September 2017. With the wrong sign of the offset the same wave arrives six hours late.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="496" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">A wrong clock costs 0.147 mGal, more than no tide correction at all (0.067</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">mGal)</text>
+<g transform="translate(0 78)">
+<line x1="70" y1="270" x2="730" y2="270" stroke="#2a3036"/>
+<line x1="70" y1="233.684" x2="730" y2="233.684" stroke="#2a3036"/>
+<line x1="70" y1="197.368" x2="730" y2="197.368" stroke="#2a3036"/>
+<line x1="70" y1="161.053" x2="730" y2="161.053" stroke="#2a3036"/>
+<line x1="70" y1="124.737" x2="730" y2="124.737" stroke="#2a3036"/>
+<line x1="70" y1="88.4211" x2="730" y2="88.4211" stroke="#2a3036"/>
+<line x1="70" y1="52.1053" x2="730" y2="52.1053" stroke="#2a3036"/>
+<text x="62" y="274.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">-0.06</text>
+<text x="62" y="238.184" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">-0.03</text>
+<text x="62" y="201.868" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">+0.00</text>
+<text x="62" y="165.553" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">+0.03</text>
+<text x="62" y="129.237" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">+0.06</text>
+<text x="62" y="92.9211" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">+0.09</text>
+<text x="62" y="56.6053" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">+0.12</text>
+<text x="70" y="290" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">00:00</text>
+<text x="180" y="290" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">04:00</text>
+<text x="290" y="290" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">08:00</text>
+<text x="400" y="290" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">12:00</text>
+<text x="510" y="290" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">16:00</text>
+<text x="620" y="290" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">20:00</text>
+<text x="730" y="290" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">24:00</text>
+<text x="400" y="312" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">local time on 12 September 2017</text>
+<text x="30" y="28" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">tide correction, mGal</text>
+<path d="M70.0 217.2L83.8 207.2L97.5 195.8L111.2 183.9L125.0 172.7L138.8 163.0L152.5 155.5L166.2 151.0L180.0 150.0L193.8 152.5L207.5 158.4L221.2 167.3L235.0 178.8L248.8 192.0L262.5 206.0L276.2 219.5L290.0 231.9L303.8 241.9L317.5 248.9L331.2 252.2L345.0 251.5L358.8 246.5L372.5 237.4L386.2 224.6L400.0 208.6L413.8 190.2L427.5 170.4L441.2 149.9L455.0 129.8L468.8 111.1L482.5 94.5L496.2 80.7L510.0 70.4L523.8 64.0L537.5 61.5L551.2 63.2L565.0 68.8L578.8 77.9L592.5 90.0L606.2 104.6L620.0 121.0L633.8 138.3L647.5 155.8L661.2 172.9L675.0 188.5L688.8 202.2L702.5 213.3L716.2 221.5L730.0 226.5" fill="none" stroke="#facc15" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#facc15" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 217.2L83.8 207.2L97.5 195.8L111.2 183.9L125.0 172.7L138.8 163.0L152.5 155.5L166.2 151.0L180.0 150.0L193.8 152.5L207.5 158.4L221.2 167.3L235.0 178.8L248.8 192.0L262.5 206.0L276.2 219.5L290.0 231.9L303.8 241.9L317.5 248.9L331.2 252.2L345.0 251.5L358.8 246.5L372.5 237.4L386.2 224.6L400.0 208.6L413.8 190.2L427.5 170.4L441.2 149.9L455.0 129.8L468.8 111.1L482.5 94.5L496.2 80.7L510.0 70.4L523.8 64.0L537.5 61.5L551.2 63.2L565.0 68.8L578.8 77.9L592.5 90.0L606.2 104.6L620.0 121.0L633.8 138.3L647.5 155.8L661.2 172.9L675.0 188.5L688.8 202.2L702.5 213.3L716.2 221.5L730.0 226.5"/></circle>
+<path d="M70.0 101.0L83.8 120.4L97.5 140.7L111.2 160.9L125.0 179.9L138.8 196.9L152.5 210.9L166.2 221.5L180.0 228.2L193.8 230.9L207.5 229.7L221.2 225.0L235.0 217.2L248.8 207.2L262.5 195.8L276.2 183.9L290.0 172.7L303.8 163.0L317.5 155.5L331.2 151.0L345.0 150.0L358.8 152.5L372.5 158.4L386.2 167.3L400.0 178.8L413.8 192.0L427.5 206.0L441.2 219.5L455.0 231.9L468.8 241.9L482.5 248.9L496.2 252.2L510.0 251.5L523.8 246.5L537.5 237.4L551.2 224.6L565.0 208.6L578.8 190.2L592.5 170.4L606.2 149.9L620.0 129.8L633.8 111.1L647.5 94.5L661.2 80.7L675.0 70.4L688.8 64.0L702.5 61.5L716.2 63.2L730.0 68.8" fill="none" stroke="#f87171" stroke-width="2.6" stroke-dasharray="6 5"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 101.0L83.8 120.4L97.5 140.7L111.2 160.9L125.0 179.9L138.8 196.9L152.5 210.9L166.2 221.5L180.0 228.2L193.8 230.9L207.5 229.7L221.2 225.0L235.0 217.2L248.8 207.2L262.5 195.8L276.2 183.9L290.0 172.7L303.8 163.0L317.5 155.5L331.2 151.0L345.0 150.0L358.8 152.5L372.5 158.4L386.2 167.3L400.0 178.8L413.8 192.0L427.5 206.0L441.2 219.5L455.0 231.9L468.8 241.9L482.5 248.9L496.2 252.2L510.0 251.5L523.8 246.5L537.5 237.4L551.2 224.6L565.0 208.6L578.8 190.2L592.5 170.4L606.2 149.9L620.0 129.8L633.8 111.1L647.5 94.5L661.2 80.7L675.0 70.4L688.8 64.0L702.5 61.5L716.2 63.2L730.0 68.8"/></circle>
+<circle cx="331.2" cy="252.2" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="421.1" cy="183.4" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="441.2" cy="153.9" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="451.3" cy="138.9" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="468.8" cy="114.3" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="488.5" cy="90.7" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="503.1" cy="77.0" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="523.8" cy="64.7" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<circle cx="603.0" cy="101.0" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
+<text x="100" y="100" font-size="13.5" font-weight="700" fill="#f87171" text-anchor="start">wrong clock, UTC+3</text>
+<text x="330" y="62" font-size="13.5" font-weight="700" fill="#facc15" text-anchor="start">right clock, UTC−3</text>
+</g>
+<line x1="20" y1="442" x2="740" y2="442" stroke="#2a3036"/>
+<text x="20" y="462" font-size="13" fill="#b9c3ca">Chart of measured results. Gold is the tide of the survey day. Dashed red is what UTC+3 in place of UTC−3 gives.</text>
+<text x="20" y="480" font-size="13" fill="#b9c3ca">Rings are the readings.</text>
+</svg>

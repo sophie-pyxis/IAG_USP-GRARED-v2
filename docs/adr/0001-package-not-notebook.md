@@ -19,6 +19,10 @@ Publish one function, `reduce_survey`, and a command line. Parameters are explic
 - Results can be compared between versions.
 - The desktop interface is gone.
 
+## When to change
+
+When most readers want to explore and not to reduce. A notebook may then call the package, but the formulas stay here.
+
 ## Sources
 
 - Hinze, W. J. et al. (2005). New standards for reducing gravity data: the North American gravity database. *Geophysics*, 70(4). [Link](https://doi.org/10.1190/1.1988183)

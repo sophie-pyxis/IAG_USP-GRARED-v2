@@ -21,6 +21,9 @@ from dataclasses import dataclass, field
 # Text that reaches the SVG must be escaped, or an ampersand would break the file.
 from html import escape
 
+# Every visible text can appear in two languages.
+from words import say
+
 # One colour per kind of thing, the same in every figure, so colour carries meaning.
 KINDS: dict[str, str] = {
     # People and calling systems are pink.
@@ -284,6 +287,14 @@ class Figure:
     # Faults found while drawing, reported together.
     faults: list[str] = field(default_factory=list)
 
+    # Runs right after the creation, before anything is measured.
+    def __post_init__(self) -> None:
+        """Translate the texts around the drawing."""
+        # Title and key are measured later, so they must already be in the final language.
+        self.title, self.kind, self.how = say(self.title), say(self.kind), say(self.how)
+        # People who do not see the figure read it in the same language.
+        self.alt = say(self.alt)
+
     # Free text goes through one method, so the size rule cannot be skipped.
     def text(
         # The figure being drawn.
@@ -306,6 +317,8 @@ class Figure:
         guard: bool = True,
     ) -> None:
         """Write one line of text; y is the baseline."""
+        # Text inside a box was translated before it was wrapped into lines.
+        text = say(text) if guard else text
         # Small text is a fault, not a style.
         if size < MIN_TEXT:
             # The message names the text so that it is easy to find.
@@ -400,6 +413,8 @@ class Figure:
         self.front.append(f'<rect x="{x + 6:g}" y="{y + 10:g}" width="4" height="{h - 20:g}" rx="2" fill="{colour}"/>')
         # The animated group ends before the text, so the words never fade.
         self.front.append("</g>")
+        # Translate before wrapping, because Portuguese needs more room.
+        label, sub = say(label), say(sub)
         # The icon takes room on the right.
         room = w - 34 - (26 if icon else 0)
         # Titles may use two lines at most.
@@ -548,6 +563,8 @@ class Figure:
         label_shift: float = 0.0,
     ) -> None:
         """Store an arrow with known corner points and place its label."""
+        # The plate is as wide as the translated words.
+        label = say(label)
         # A neutral line unless the drawing gives it a meaning.
         colour = KINDS[kind] if kind else "#a9bdd3"
         # Without words there is no plate.
@@ -600,6 +617,8 @@ class Figure:
         rows: list[tuple[str, str]],
     ) -> None:
         """Draw an entity with its columns and what each one holds."""
+        # Column names are code and stay as they are; their meaning is translated.
+        title, rows = say(title), [(column, say(meaning)) for column, meaning in rows]
         # Height follows the number of rows.
         height = 44 + 24 * len(rows)
         # The table takes part in the rules like any box.
@@ -745,15 +764,15 @@ class Figure:
             # A quiet line helps to read the height.
             self.back.append(f'<line x1="{x:g}" y1="{level:g}" x2="{x + w:g}" y2="{level:g}" stroke="{LINE}"/>')
             # The value on the left.
-            self.text(x - 8, level + 4.5, label, 13, INK_SOFT, anchor="end", guard=False)
+            self.text(x - 8, level + 4.5, say(label), 13, INK_SOFT, anchor="end", guard=False)
         # Values under the plot.
         for fraction, label in x_ticks:
             # Centred under its position.
-            self.text(x + w * fraction, y + h + 20, label, 13, INK_SOFT, anchor="middle", guard=False)
+            self.text(x + w * fraction, y + h + 20, say(label), 13, INK_SOFT, anchor="middle", guard=False)
         # The horizontal axis says what it measures.
-        self.text(x + w / 2, y + h + 42, x_label, 13, INK_SOFT, anchor="middle", guard=False)
+        self.text(x + w / 2, y + h + 42, say(x_label), 13, INK_SOFT, anchor="middle", guard=False)
         # The vertical axis name sits on top, where it needs no rotation.
-        self.text(x - 40 if x >= 40 else 0, y - 12, y_label, 13, INK_SOFT, guard=False)
+        self.text(x - 40 if x >= 40 else 0, y - 12, say(y_label), 13, INK_SOFT, guard=False)
 
     # Drawings with their own shapes, such as the hero scene, need a way in.
     def raw(self, svg: str, behind: bool = False) -> None:
@@ -1030,6 +1049,8 @@ def sequence(
         level = 98 + 46 * index
         # A message to itself is a step inside one actor.
         if source == target:
+            # A note is measured before it is drawn, so translate it first.
+            words = say(words)
             # The step is a small note on the lifeline.
             size = text_width(words, 13) + 20
             # The note must stay inside the canvas.

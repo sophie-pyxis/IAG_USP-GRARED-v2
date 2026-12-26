@@ -17,7 +17,7 @@
     // Screen readers announce the state of the switch.
     motion.setAttribute("aria-pressed", String(still));
     // The words say what the next press does.
-    motion.textContent = still ? "Start motion" : "Stop motion";
+    motion.textContent = still ? motion.dataset.start : motion.dataset.stop;
   };
   // A press flips the state.
   motion.addEventListener("click", () => {
@@ -32,7 +32,9 @@
   // The bar at the top of the page.
   const bar = document.querySelector(".progress");
   // Menu links, paired with their sections below.
-  const links = [...document.querySelectorAll("nav a")];
+  const links = [...document.querySelectorAll('nav a[href^="#"]')];
+  // The link to the other language.
+  const language = document.getElementById("language");
   // Update both reading aids together.
   const showPlace = () => {
     // How far the page can scroll.
@@ -41,6 +43,8 @@
     bar.style.transform = `scaleX(${room > 0 ? scrollY / room : 0})`;
     // The current section is the last one whose top has passed the menu.
     const current = links.filter((link) => document.querySelector(link.hash).getBoundingClientRect().top < 140).pop();
+    // A change of language keeps the place in the text.
+    language.hash = current?.hash ?? "";
     // Mark one link and clear the others.
     for (const link of links) {
       // The attribute is read by screen readers and by the style sheet.

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 568" width="760" role="img" aria-labelledby="checks-t checks-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="checks-t">An impossible input stops the work, and an unlikely one gets a warning beside the result</title>
+<desc id="checks-d">Three questions: is every cell possible, does the loop close, is anything unlikely. The first two lead to a refusal with line numbers, the third to a warning.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="568" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">An impossible input stops the work, and an unlikely one gets a warning beside</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">the result</text>
+<g transform="translate(0 78)">
+<path d="M195 60L195 116" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 116) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M195 60L195 116"/></circle>
+<path d="M195 190L195 246" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 246) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M195 190L195 246"/></circle>
+<path d="M195 320L195 374" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 374) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M195 320L195 374"/></circle>
+<path d="M360 153L480 153" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 153) rotate(0)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M360 153L480 153"/></circle>
+<path d="M360 283L480 283" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 283) rotate(0)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M360 283L480 283"/></circle>
+<path d="M360 405L480 405" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 405) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.00s" repeatCount="indefinite" path="M360 405L480 405"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="30" y="0" width="330" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="0" width="330" height="60" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="36" y="10" width="4" height="40" rx="2" fill="#fb923c"/>
+</g>
+<text x="50" y="26" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Survey file</text>
+<text x="50" y="45" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">one line per reading</text>
+<path transform="translate(329 10) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="30" y="116" width="330" height="74" rx="12" fill="#14181b"/>
+<rect x="30" y="116" width="330" height="74" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="126" width="4" height="54" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="149" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Is every cell possible?</text>
+<text x="50" y="168" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">numbers, units, dates, readings that agree</text>
+<path transform="translate(329 126) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="30" y="246" width="330" height="74" rx="12" fill="#14181b"/>
+<rect x="30" y="246" width="330" height="74" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="256" width="4" height="54" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="279" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Does the loop close?</text>
+<text x="50" y="298" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">time order, same base at both ends</text>
+<path transform="translate(329 256) scale(.85)" d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="30" y="374" width="330" height="62" rx="12" fill="#14181b"/>
+<rect x="30" y="374" width="330" height="62" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="384" width="4" height="42" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="401" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Is something unlikely?</text>
+<text x="50" y="420" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">clock, base, doubtful table row</text>
+<path transform="translate(329 384) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="480" y="116" width="250" height="204" rx="12" fill="#14181b"/>
+<rect x="480" y="116" width="250" height="204" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="486" y="126" width="4" height="184" rx="2" fill="#f87171"/>
+</g>
+<text x="500" y="197" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">SurveyError</text>
+<text x="500" y="216" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">names each line and the reason,</text>
+<text x="500" y="233" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">up to ten at once; no result is</text>
+<text x="500" y="250" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">written</text>
+<path transform="translate(699 126) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="480" y="374" width="250" height="62" rx="12" fill="#14181b"/>
+<rect x="480" y="374" width="250" height="62" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="486" y="384" width="4" height="42" rx="2" fill="#facc15"/>
+</g>
+<text x="500" y="401" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Result</text>
+<text x="500" y="420" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">clean, or with SurveyWarning</text>
+<path transform="translate(699 384) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="202" y="78" width="129.13" height="20" rx="6" fill="#0b0d0e"/>
+<text x="266.565" y="92.5" font-size="13" fill="#f2f4f3" text-anchor="middle">nothing is guessed</text>
+<rect x="202" y="208" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="219.115" y="222.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="202" y="337" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="219.115" y="351.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="406.59" y="128" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="420" y="142.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="406.59" y="258" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="420" y="272.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="385.53" y="380" width="68.94" height="20" rx="6" fill="#0b0d0e"/>
+<text x="420" y="394.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes or no</text>
+</g>
+<line x1="20" y1="532" x2="740" y2="532" stroke="#2a3036"/>
+<text x="20" y="552" font-size="13" fill="#b9c3ca">Decision. Start at the top. The red box ends without a number, the gold box ends with one.</text>
+</svg>

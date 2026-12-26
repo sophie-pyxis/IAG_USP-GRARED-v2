@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 562" width="760" role="img" aria-labelledby="modules-t modules-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="modules-t">The formulas never read a file, so each one can be tested with three numbers</title>
+<desc id="modules-d">The command line calls reduction and uncertainty. Reduction calls survey for the checks, then calibration, tide and corrections. Calibration reads the tables.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="562" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The formulas never read a file, so each one can be tested with three numbers</text>
+<g transform="translate(0 54)">
+<rect x="12" y="76" width="736" height="358" rx="16" fill="#a1a1aa" fill-opacity="0.05" stroke="#a1a1aa" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<path d="M310 60L310 130" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(310 130) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M310 60L310 130"/></circle>
+<path d="M420 30L615 30L615 130" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(615 130) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="4.21s" begin="-0.40s" repeatCount="indefinite" path="M420 30L615 30L615 130"/></circle>
+<path d="M500 163L420 163" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(420 163) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M500 163L420 163"/></circle>
+<path d="M244 196L244 224L110 224L110 252" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(110 252) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-1.20s" repeatCount="indefinite" path="M244 196L244 224L110 224L110 252"/></circle>
+<path d="M294.6 196L295 252" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(295 252) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M294.6 196L295 252"/></circle>
+<path d="M354 196L354 234L475 234L475 252" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(475 252) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.53s" begin="-2.00s" repeatCount="indefinite" path="M354 196L354 234L475 234L475 252"/></circle>
+<path d="M398 196L398 214L652 214L652 252" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(652 252) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="4.43s" begin="-2.40s" repeatCount="indefinite" path="M398 196L398 214L652 214L652 252"/></circle>
+<path d="M295 326L295 370" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(295 370) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.80s" repeatCount="indefinite" path="M295 326L295 370"/></circle>
+<text x="28" y="100" font-size="13.5" font-weight="700" fill="#a1a1aa" text-anchor="start">Usable from Python</text>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="200" y="0" width="220" height="60" rx="12" fill="#14181b"/>
+<rect x="200" y="0" width="220" height="60" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="206" y="10" width="4" height="40" rx="2" fill="#c084fc"/>
+</g>
+<text x="220" y="26" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">cli.py</text>
+<text x="220" y="45" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">options, table, messages</text>
+<path transform="translate(389 10) scale(.85)" d="M3 4h18v16H3zM3 9h18M6 6.5h.01M9 6.5h.01" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="500" y="130" width="230" height="66" rx="12" fill="#14181b"/>
+<rect x="500" y="130" width="230" height="66" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="506" y="140" width="4" height="46" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="520" y="159" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">uncertainty.py</text>
+<text x="520" y="178" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">how sure are we?</text>
+<path transform="translate(699 140) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="200" y="130" width="220" height="66" rx="12" fill="#14181b"/>
+<rect x="200" y="130" width="220" height="66" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="206" y="140" width="4" height="46" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="220" y="159" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">reduction.py</text>
+<text x="220" y="178" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">the order of the steps</text>
+<path transform="translate(389 140) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="30" y="252" width="160" height="74" rx="12" fill="#14181b"/>
+<rect x="30" y="252" width="160" height="74" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="262" width="4" height="54" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="285" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">survey.py</text>
+<text x="50" y="304" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">every cell checked</text>
+<path transform="translate(159 262) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="210" y="252" width="170" height="74" rx="12" fill="#14181b"/>
+<rect x="210" y="252" width="170" height="74" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="216" y="262" width="4" height="54" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="230" y="285" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">calibration.py</text>
+<text x="230" y="304" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">counter to mGal</text>
+<path transform="translate(349 262) scale(.85)" d="M8 11a4 4 0 1 0 .01 0M11 12l9-9M17 6l3 3M14 9l2 2" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="400" y="252" width="150" height="74" rx="12" fill="#14181b"/>
+<rect x="400" y="252" width="150" height="74" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="406" y="262" width="4" height="54" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="420" y="285" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">tide.py</text>
+<text x="420" y="304" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Moon and Sun</text>
+<path transform="translate(519 262) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="566" y="252" width="172" height="74" rx="12" fill="#14181b"/>
+<rect x="566" y="252" width="172" height="74" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="572" y="262" width="4" height="54" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="586" y="285" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">corrections.py</text>
+<text x="586" y="304" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">height and latitude</text>
+<path transform="translate(707 262) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.6s">
+<rect x="195" y="370" width="200" height="54" rx="12" fill="#14181b"/>
+<rect x="195" y="370" width="200" height="54" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="201" y="380" width="4" height="34" rx="2" fill="#38bdf8"/>
+</g>
+<text x="215" y="401.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">calibration.csv</text>
+<path transform="translate(364 380) scale(.85)" d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="249.79" y="85" width="53.21" height="20" rx="6" fill="#0b0d0e"/>
+<text x="276.395" y="99.5" font-size="13" fill="#f2f4f3" text-anchor="middle">reduce</text>
+<rect x="466.39" y="5" width="102.22" height="20" rx="6" fill="#0b0d0e"/>
+<text x="517.5" y="19.5" font-size="13" fill="#f2f4f3" text-anchor="middle">with --explain</text>
+</g>
+<line x1="20" y1="508" x2="740" y2="508" stroke="#2a3036"/>
+<text x="20" y="528" font-size="13" fill="#b9c3ca">Components (C4, level 3). Arrows go from the caller to what it uses. Violet talks to people, lime checks, mint</text>
+<text x="20" y="546" font-size="13" fill="#b9c3ca">computes, blue holds data.</text>
+</svg>

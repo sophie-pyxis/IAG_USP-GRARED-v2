@@ -17,3 +17,7 @@ Read decimal degrees and a local timestamp with a declared UTC offset.
 ## Consequences
 
 - Old files must be converted once.
+
+## When to change
+
+When field files start to arrive with one time zone per reading, for example from a survey that crosses a border.

@@ -1,1 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-12 -12 884 652" width="884" height="652" role="img" aria-label="Without the return to base, drift has no answer" font-size="13" style="font-family:Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"><title>Without the return to base, drift has no answer</title><style>.n{animation:wave 5.2s ease-in-out calc(var(--i)*210ms) infinite}.grow,.grow-y,.draw,.sweep,.fade,.pop{animation:breathe 3.6s ease-in-out infinite}@keyframes wave{0%,70%,100%{opacity:1}35%{opacity:.72}}@keyframes breathe{0%,100%{opacity:1}50%{opacity:.7}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.pl{display:none}}</style><rect x="-12" y="-12" width="884" height="652" rx="16" fill="#0f1419"/><defs><marker id="ah-k" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.2L10 5L0 8.8L2.6 5Z" fill="#a9bdd3"/></marker></defs><text class="ti" x="24" y="26" font-size="16" font-weight="650" fill="#e6edf3">Without the return to base, drift has no answer</text><circle cx="430" cy="311" r="165" fill="none" stroke="#5a6b82" stroke-width="1.4" stroke-dasharray="3 7"/><text class="lb" x="430" y="309" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">One loop</text><path class="e e-data" d="M485.9 155.8A165 165 0 0 1 585.2 255.1" fill="none" stroke="#338ced" stroke-width="2.2" marker-end="url(#ah-k)"/><path class="e e-data" d="M585.2 366.9A165 165 0 0 1 485.9 466.2" fill="none" stroke="#338ced" stroke-width="2.2" marker-end="url(#ah-k)"/><path class="e e-data" d="M374.1 466.2A165 165 0 0 1 274.8 366.9" fill="none" stroke="#338ced" stroke-width="2.2" marker-end="url(#ah-k)"/><path class="e e-data" d="M274.8 255.1A165 165 0 0 1 374.1 155.8" fill="none" stroke="#338ced" stroke-width="2.2" marker-end="url(#ah-k)"/><g class="n k-env" style="--i:0" data-id="c0" data-seq="0" tabindex="0"><rect x="332" y="88" width="196" height="58" rx="12" fill="#1f3146" stroke="#60A5FA" stroke-width="1.4"/><text x="344" y="111" font-size="12" font-weight="700" fill="#60A5FA">1</text><text class="lb" x="360" y="111" text-anchor="start" font-size="12.5" font-weight="600" fill="#e6edf3">Base</text><text class="sb" x="360" y="129" text-anchor="start" font-size="12" fill="#b3c1d1">known gravity</text></g><g class="n k-env" style="--i:1" data-id="c1" data-seq="1" tabindex="0"><rect x="595" y="282" width="196" height="58" rx="12" fill="#1f3146" stroke="#60A5FA" stroke-width="1.4"/><text x="607" y="305" font-size="12" font-weight="700" fill="#60A5FA">2</text><text class="lb" x="623" y="305" text-anchor="start" font-size="12.5" font-weight="600" fill="#e6edf3">Stations</text><text class="sb" x="623" y="323" text-anchor="start" font-size="12" fill="#b3c1d1">three readings each</text></g><g class="n k-env" style="--i:2" data-id="c2" data-seq="2" tabindex="0"><rect x="332" y="476" width="196" height="58" rx="12" fill="#1f3146" stroke="#60A5FA" stroke-width="1.4"/><text x="344" y="499" font-size="12" font-weight="700" fill="#60A5FA">3</text><text class="lb" x="360" y="499" text-anchor="start" font-size="12.5" font-weight="600" fill="#e6edf3">Base again</text><text class="sb" x="360" y="517" text-anchor="start" font-size="12" fill="#b3c1d1">the difference is drift</text></g><g class="n k-env" style="--i:3" data-id="c3" data-seq="3" tabindex="0"><rect x="69" y="282" width="196" height="58" rx="12" fill="#1f3146" stroke="#60A5FA" stroke-width="1.4"/><text x="81" y="305" font-size="12" font-weight="700" fill="#60A5FA">4</text><text class="lb" x="97" y="305" text-anchor="start" font-size="12.5" font-weight="600" fill="#e6edf3">Share the drift</text><text class="sb" x="97" y="323" text-anchor="start" font-size="12" fill="#b3c1d1">by elapsed time</text></g><g class="key"><line x1="24" y1="574.0" x2="836.0" y2="574.0" stroke="#5a6b82" stroke-opacity="0.6"/><text class="ky" x="24" y="594.0" font-size="12" fill="#9aa8ba"><tspan font-weight="700" fill="#b3c1d1">How to read · Cycle:</tspan> follow the arrows round; the last step feeds the first again.</text><text class="ky" x="24" y="610.8" font-size="12" fill="#9aa8ba"><tspan font-weight="700" fill="#b3c1d1">Shows:</tspan> one survey loop.</text></g><circle class="pl" r="4.5" fill="#0f1419" stroke="#338ced" stroke-width="2.2"><animateMotion dur="3.2s" begin="-0.00s" repeatCount="indefinite" path="M485.9 155.8A165 165 0 0 1 585.2 255.1"/></circle><circle class="pl" r="4.5" fill="#0f1419" stroke="#338ced" stroke-width="2.2"><animateMotion dur="3.2s" begin="-0.55s" repeatCount="indefinite" path="M585.2 366.9A165 165 0 0 1 485.9 466.2"/></circle><circle class="pl" r="4.5" fill="#0f1419" stroke="#338ced" stroke-width="2.2"><animateMotion dur="3.2s" begin="-1.10s" repeatCount="indefinite" path="M374.1 466.2A165 165 0 0 1 274.8 366.9"/></circle><circle class="pl" r="4.5" fill="#0f1419" stroke="#338ced" stroke-width="2.2"><animateMotion dur="3.2s" begin="-1.65s" repeatCount="indefinite" path="M274.8 255.1A165 165 0 0 1 374.1 155.8"/></circle></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 564" width="760" role="img" aria-labelledby="loop-t loop-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="loop-t">The second visit to the base is what reveals 0.155 mGal of drift</title>
+<desc id="loop-d">The crew reads the base, visits the stations, returns to the base after 9.9 hours, and gives all readings to GRARED, which shares the closing error along the day.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="564" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The second visit to the base is what reveals 0.155 mGal of drift</text>
+<g transform="translate(0 54)">
+<line x1="95" y1="46" x2="95" y2="452" stroke="#f472b6" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="285" y1="46" x2="285" y2="452" stroke="#38bdf8" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="475" y1="46" x2="475" y2="452" stroke="#fb923c" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="665" y1="46" x2="665" y2="452" stroke="#6ee7b7" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<path d="M95 98L285 98" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 98) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.00s" repeatCount="indefinite" path="M95 98L285 98"/></circle>
+<path d="M285 144L95 144" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 144) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.40s" repeatCount="indefinite" path="M285 144L95 144"/></circle>
+<path d="M95 190L475 190" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(475 190) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="5.43s" begin="-0.80s" repeatCount="indefinite" path="M95 190L475 190"/></circle>
+<path d="M475 236L95 236" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 236) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="5.43s" begin="-1.20s" repeatCount="indefinite" path="M475 236L95 236"/></circle>
+<path d="M95 282L285 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 282) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-1.60s" repeatCount="indefinite" path="M95 282L285 282"/></circle>
+<path d="M285 328L95 328" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 328) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-2.00s" repeatCount="indefinite" path="M285 328L95 328"/></circle>
+<path d="M95 374L665 374" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(665 374) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="8.14s" begin="-2.40s" repeatCount="indefinite" path="M95 374L665 374"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
+<rect x="16" y="10" width="4" height="26" rx="2" fill="#f472b6"/>
+</g>
+<text x="30" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Crew and meter</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="206" y="10" width="4" height="26" rx="2" fill="#38bdf8"/>
+</g>
+<text x="220" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Base</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="396" y="10" width="4" height="26" rx="2" fill="#fb923c"/>
+</g>
+<text x="410" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Stations</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="586" y="10" width="4" height="26" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="600" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">GRARED</text>
+<rect class="breathe" x="599.49" y="400" width="131.02" height="28" rx="8" fill="#14181b" stroke="#6ee7b7"/>
+<text x="665" y="418.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">share drift by time</text>
+<rect x="135.185" y="73" width="109.63" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">09:30, first visit</text>
+<rect x="146.04" y="119" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">dial 2381.74</text>
+<rect x="198.92" y="165" width="172.16" height="20" rx="6" fill="#0b0d0e"/>
+<text x="285" y="179.5" font-size="13" fill="#f2f4f3" text-anchor="middle">seven readings on the hill</text>
+<rect x="207.045" y="211" width="155.91" height="20" rx="6" fill="#0b0d0e"/>
+<text x="285" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">three places read twice</text>
+<rect x="124.98" y="257" width="130.04" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">19:23, second visit</text>
+<rect x="146.04" y="303" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="317.5" font-size="13" fill="#f2f4f3" text-anchor="middle">dial 2381.77</text>
+<rect x="340.2" y="349" width="79.6" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="363.5" font-size="13" fill="#f2f4f3" text-anchor="middle">survey.csv</text>
+</g>
+<line x1="20" y1="528" x2="740" y2="528" stroke="#2a3036"/>
+<text x="20" y="548" font-size="13" fill="#b9c3ca">Sequence. Time runs downwards. Solid arrows are visits, dashed arrows are readings that come back.</text>
+</svg>

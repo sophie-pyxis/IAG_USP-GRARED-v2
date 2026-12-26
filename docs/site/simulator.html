@@ -1,0 +1,49 @@
+<style>
+/* One row per correction: name, bar and number. */
+.sizes { list-style: none; padding: 0; margin: 0 0 1rem; }
+/* The bar takes the room that name and number leave. */
+.sizes li { display: grid; grid-template-columns: 8.2rem 1fr 7rem; gap: .6rem; align-items: center; margin-bottom: .45rem; }
+/* The track shows the full scale, from 0.001 to 1,000 mGal. */
+.sizes i { display: block; height: 1rem; border-radius: .4rem; background: #22292f; overflow: hidden; }
+/* The colour is set per row. */
+.sizes b { display: block; height: 100%; border-radius: .4rem; background: var(--tone); }
+/* Numbers line up at the decimal point. */
+.sizes output { text-align: right; }
+/* The answer is the largest text of the panel. */
+.answer { font-size: 1.6rem; line-height: 1.3; margin: .2rem 0; font-weight: 700; }
+/* The verdict has a frame that changes with the result. */
+.verdict { border: 1px solid var(--mint); border-radius: .8rem; padding: .8rem 1rem; margin: 0; min-height: 7.5rem; }
+/* Red frame when the answer is wrong; the words say it too. */
+.verdict[data-wrong="true"] { border-color: #f87171; }
+/* The small sky uses the full width of its column. */
+.sky { display: block; width: 100%; height: auto; border-radius: .8rem; background: #0b0d0e; margin-bottom: 1rem; }
+</style>
+<p>A meter leaves the base at 06:00, reads your station once and is back at 20:00. The rock hides a Bouguer anomaly of exactly −100 mGal. Move the station anywhere: a right reduction always gives −100 back. Then make one of the three mistakes and see what the loop tells you.</p>
+<div class="panel">
+<div>
+<label for="s-lat">Latitude of the station <output id="o-lat" for="s-lat"></output>
+<input id="s-lat" type="range" min="-60" max="60" step="0.5" value="-22.5"></label>
+<label for="s-alt">Height of the station <output id="o-alt" for="s-alt"></output>
+<input id="s-alt" type="range" min="0" max="5000" step="5" value="2455"></label>
+<label for="s-hour">Hour of the reading <output id="o-hour" for="s-hour"></output>
+<input id="s-hour" type="range" min="6.5" max="19.5" step="0.25" value="14.5"></label>
+<label for="s-drift">Drift of the meter <output id="o-drift" for="s-drift"></output>
+<input id="s-drift" type="range" min="-0.05" max="0.05" step="0.005" value="0.015"></label>
+<h3>Mistakes to try</h3>
+<label for="s-clock">Clock used for the tide
+<select id="s-clock"><option value="right">Right: UTC−3</option><option value="sign">Lost minus sign: UTC+3</option><option value="none">Tide not corrected</option></select></label>
+<label for="s-error">Error in the measured height <output id="o-error" for="s-error"></output>
+<input id="s-error" type="range" min="-10" max="10" step="0.5" value="0"></label>
+<label for="s-density">Density you assume (the rock is 2.67) <output id="o-density" for="s-density"></output>
+<input id="s-density" type="range" min="1.8" max="3.2" step="0.01" value="2.67"></label>
+<button type="button" id="s-reset">Back to the start</button>
+</div>
+<div>
+<svg class="sky" id="sky" viewBox="0 0 360 170" role="img" aria-label="The station on its hill and the Moon above or below the horizon"></svg>
+<ul class="sizes" id="sizes"></ul>
+<p><small>Bars are logarithmic: each quarter of the track is about 30 times more. Sign and size are in the number, in mGal. Tripod, tide and free air are added; drift, latitude and rock slab are taken away.</small></p>
+<p class="answer">Anomaly found: <output id="o-answer"></output></p>
+<p>Closing error of the base after the drift line: <output id="o-close"></output></p>
+<p class="verdict" id="verdict" role="status" aria-live="polite"></p>
+</div>
+</div>

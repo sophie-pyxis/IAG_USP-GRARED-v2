@@ -14,6 +14,9 @@ from __future__ import annotations
 # Paths work the same on all systems.
 from pathlib import Path
 
+# A small table for the example of the maker.
+import numpy as np
+
 # The table is a CSV.
 import pandas as pd
 
@@ -21,7 +24,7 @@ import pandas as pd
 import pytest
 
 # Only public names, so these tests also ran on version 2.0.0, where three of the rules failed.
-from grared import Survey, reduce_survey
+from grared import Survey, calibration, reduce_survey
 
 # The repository is the folder above tests/.
 ROOT = Path(__file__).parents[1]
@@ -85,6 +88,21 @@ def test_the_doubtful_row_keeps_its_number_and_gives_a_warning() -> None:
         result = reduce_survey(loop(2450), Survey("965", 978789.852, -3))
     # The number is the one of version 2.0.0: 2423.47 + 50 x 1.01109.
     assert result["reading_mgal"].iloc[1] == pytest.approx(2474.0245)
+
+
+# The manual of the maker shows one conversion with all its numbers.
+def test_the_rule_gives_the_worked_example_of_the_maker(monkeypatch: pytest.MonkeyPatch) -> None:
+    """LaCoste and Romberg, manual of models G and D, page 1-8: 2654.32 is 2674.96 mGal."""
+    # The part of the table printed in the manual: counter, value and factor.
+    rows = np.array([[2500, 2600, 2700], [2519.42, 2620.21, 2721.01], [1.00794, 1.00799, 1.00805]])
+    # The package sees that table under the name "manual".
+    monkeypatch.setattr(calibration, "_tables", lambda: {"manual": tuple(rows)})
+    # The reading of the example.
+    result = calibration.to_mgal(np.array([2654.32]), "manual", [1])
+    # The manual rounds to two decimals, and rounds the product first.
+    assert result[0] == pytest.approx(2674.96, abs=0.006)
+    # The same page shows how a table is built: next value = value + 100 factors.
+    assert rows[1][1:] == pytest.approx(rows[1][:-1] + 100 * rows[2][:-1], abs=0.01)
 
 
 # A table of ones converts nothing.

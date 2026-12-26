@@ -147,6 +147,8 @@ def read(path: Path) -> list[Line]:
             continue
         # The comment on this line, if any.
         column, words = comments.get(number, (len(raw), ""))
+        # A note for a tool explains nothing to a person, so the comment above still counts.
+        words = "" if words.startswith(("noqa", "type: ignore")) else words
         # What is left of the line is code.
         code = raw[:column].rstrip()
         # A line with no code is blank or only a comment.

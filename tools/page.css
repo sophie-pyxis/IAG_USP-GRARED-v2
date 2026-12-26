@@ -28,8 +28,10 @@ nav a[aria-current] { color: var(--ink); border-color: var(--mint); }
 button, input, select { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid #5a6b78; border-radius: .6rem; padding: .45rem .9rem; }
 /* The pointer says that it can be pressed. */
 button { cursor: pointer; }
-/* The motion switch moves to the end of the menu. */
-#motion { margin-left: auto; font-size: .95rem; }
+/* Language and motion move to the end of the menu. */
+#language { margin-left: auto; color: var(--ink); border: 1px solid #5a6b78; border-radius: .6rem; padding: .35rem .8rem; }
+/* The motion switch is as quiet as the link beside it. */
+#motion { font-size: .95rem; }
 /* A colour for sliders and check boxes that fits the theme. */
 input { accent-color: var(--mint); }
 /* A slider needs the whole width to be precise. */
@@ -68,6 +70,8 @@ small { color: var(--soft); font-size: .875rem; }
 table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; font-variant-numeric: tabular-nums; }
 /* A thin line between rows guides the eye. */
 th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--line); }
+/* A number must never break in the middle; a wide table scrolls instead. */
+th, td { overflow-wrap: normal; }
 /* Header cells are softer than the data. */
 th { color: var(--soft); font-weight: 600; }
 /* One closed block per file. */

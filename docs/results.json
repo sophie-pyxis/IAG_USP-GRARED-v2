@@ -1,0 +1,539 @@
+{
+ "beyond_table": [
+  {
+   "error": 3.3975,
+   "likely": 7536.9775,
+   "meter": "257",
+   "old": 7533.58
+  },
+  {
+   "error": 3.309,
+   "likely": 7529.789,
+   "meter": "372",
+   "old": 7526.48
+  },
+  {
+   "error": 2.726,
+   "likely": 7425.136,
+   "meter": "454",
+   "old": 7422.41
+  },
+  {
+   "error": 1.975,
+   "likely": 7355.635,
+   "meter": "41",
+   "old": 7353.66
+  },
+  {
+   "error": 1.94,
+   "likely": 7324.19,
+   "meter": "602",
+   "old": 7322.25
+  },
+  {
+   "error": 1.451,
+   "likely": 7290.371,
+   "meter": "11",
+   "old": 7288.92
+  },
+  {
+   "error": 1.0075,
+   "likely": 7196.8575,
+   "meter": "622",
+   "old": 7195.85
+  },
+  {
+   "error": 0.8965,
+   "likely": 7180.9865,
+   "meter": "613",
+   "old": 7180.09
+  },
+  {
+   "error": 0.8785,
+   "likely": 7192.2185,
+   "meter": "913",
+   "old": 7191.34
+  },
+  {
+   "error": 0.7605,
+   "likely": 7175.5205,
+   "meter": "914",
+   "old": 7174.76
+  },
+  {
+   "error": 0.6225,
+   "likely": 7145.3725,
+   "meter": "674",
+   "old": 7144.75
+  },
+  {
+   "error": 0.4145,
+   "likely": 7127.0045,
+   "meter": "965",
+   "old": 7126.59
+  },
+  {
+   "error": 0.224,
+   "likely": 7092.364,
+   "meter": "996",
+   "old": 7092.14
+  },
+  {
+   "error": 0.0,
+   "likely": 7050.0,
+   "meter": "915",
+   "old": 7050.0
+  }
+ ],
+ "budget": {
+  "altitude_bouguer": 0.0983,
+  "altitude_free_air": 0.1543,
+  "base": 0.03,
+  "calibration": 0.0627,
+  "density": 10.2914,
+  "instrument_height": 0.0008,
+  "latitude": 0.0064,
+  "reading": 0.1016,
+  "tide": 0.0061,
+  "total_bouguer": 10.2926,
+  "total_free_air": 0.1976
+ },
+ "constants": {
+  "per_metre": 0.1967,
+  "slab_at_summit": 0.104,
+  "wgs84_shift": 0.1436
+ },
+ "loop": {
+  "closing_error": 0.1553,
+  "hours": 9.8833,
+  "maker_drift": 0.0069,
+  "pairs": 3,
+  "reading_sigma": 0.0829
+ },
+ "mistakes": [
+  {
+   "error": 242.6172,
+   "mistake": "One digit moved in one of three readings"
+  },
+  {
+   "error": 10.2914,
+   "mistake": "Density 2.77 in place of 2.67 g/cm3"
+  },
+  {
+   "error": 0.1967,
+   "mistake": "Height wrong by 1 m"
+  },
+  {
+   "error": 0.1553,
+   "mistake": "Drift ignored"
+  },
+  {
+   "error": 0.1469,
+   "mistake": "Clock with the wrong sign (UTC+3)"
+  },
+  {
+   "error": 0.0665,
+   "mistake": "Tide ignored"
+  },
+  {
+   "error": 0.0132,
+   "mistake": "12 September read as 9 December"
+  },
+  {
+   "error": 0.0006,
+   "mistake": "Tripod ignored"
+  }
+ ],
+ "profile": [
+  {
+   "altitude_m": 25.0,
+   "bouguer_anomaly": -19.9257,
+   "drift": 0.0,
+   "free_air_anomaly": -17.1275,
+   "minutes": 0.0,
+   "observed_gravity": 978789.852,
+   "station": 1.0,
+   "tide": -0.0453
+  },
+  {
+   "altitude_m": 480.0,
+   "bouguer_anomaly": -93.7225,
+   "drift": 0.0513,
+   "free_air_anomaly": -39.9978,
+   "minutes": 196.0,
+   "observed_gravity": 978600.946,
+   "station": 2.0,
+   "tide": 0.0115
+  },
+  {
+   "altitude_m": 1250.0,
+   "bouguer_anomaly": -118.2005,
+   "drift": 0.0628,
+   "free_air_anomaly": 21.7075,
+   "minutes": 240.0,
+   "observed_gravity": 978419.2746,
+   "station": 3.0,
+   "tide": 0.0359
+  },
+  {
+   "altitude_m": 1675.0,
+   "bouguer_anomaly": -126.4839,
+   "drift": 0.0686,
+   "free_air_anomaly": 60.9928,
+   "minutes": 262.0,
+   "observed_gravity": 978325.5252,
+   "station": 4.0,
+   "tide": 0.0483
+  },
+  {
+   "altitude_m": 2455.0,
+   "bouguer_anomaly": -135.4224,
+   "drift": 0.0786,
+   "free_air_anomaly": 139.3569,
+   "minutes": 300.0,
+   "observed_gravity": 978162.9431,
+   "station": 5.0,
+   "tide": 0.0686
+  },
+  {
+   "altitude_m": 1675.0,
+   "bouguer_anomaly": -126.5673,
+   "drift": 0.0898,
+   "free_air_anomaly": 60.9094,
+   "minutes": 343.0,
+   "observed_gravity": 978325.4419,
+   "station": 6.0,
+   "tide": 0.0881
+  },
+  {
+   "altitude_m": 1250.0,
+   "bouguer_anomaly": -118.0517,
+   "drift": 0.0982,
+   "free_air_anomaly": 21.8563,
+   "minutes": 375.0,
+   "observed_gravity": 978419.4234,
+   "station": 7.0,
+   "tide": 0.0994
+  },
+  {
+   "altitude_m": 480.0,
+   "bouguer_anomaly": -93.5988,
+   "drift": 0.11,
+   "free_air_anomaly": -39.8741,
+   "minutes": 420.0,
+   "observed_gravity": 978601.0698,
+   "station": 8.0,
+   "tide": 0.1096
+  },
+  {
+   "altitude_m": 25.0,
+   "bouguer_anomaly": -19.9257,
+   "drift": 0.1553,
+   "free_air_anomaly": -17.1275,
+   "minutes": 593.0,
+   "observed_gravity": 978789.852,
+   "station": 1.0,
+   "tide": 0.0796
+  }
+ ],
+ "sizes": {
+  "bouguer_anomaly": {
+   "high": -19.9257,
+   "low": -135.4224,
+   "summit": -135.4224
+  },
+  "bouguer_correction": {
+   "high": 274.7793,
+   "low": 2.7982,
+   "summit": 274.7793
+  },
+  "drift": {
+   "high": 0.1553,
+   "low": 0.0,
+   "summit": 0.0786
+  },
+  "free_air_anomaly": {
+   "high": 139.3569,
+   "low": -39.9978,
+   "summit": 139.3569
+  },
+  "free_air_correction": {
+   "high": 757.6032,
+   "low": 7.7149,
+   "summit": 757.6032
+  },
+  "normal_gravity": {
+   "high": 978814.6944,
+   "low": 978781.1894,
+   "summit": 978781.1894
+  },
+  "observed_gravity": {
+   "high": 978789.852,
+   "low": 978162.9431,
+   "summit": 978162.9431
+  },
+  "tide": {
+   "high": 0.1096,
+   "low": -0.0453,
+   "summit": 0.0686
+  },
+  "tripod_correction": {
+   "high": 0.0037,
+   "low": 0.0025,
+   "summit": 0.0031
+  }
+ },
+ "tide": {
+  "largest": 0.0038,
+  "points": 400,
+  "typical": 0.0009
+ },
+ "tide_day": [
+  [
+   0.0,
+   -0.0164,
+   0.0796
+  ],
+  [
+   0.5,
+   -0.0081,
+   0.0636
+  ],
+  [
+   1.0,
+   0.0013,
+   0.0468
+  ],
+  [
+   1.5,
+   0.0111,
+   0.0301
+  ],
+  [
+   2.0,
+   0.0204,
+   0.0144
+  ],
+  [
+   2.5,
+   0.0284,
+   0.0004
+  ],
+  [
+   3.0,
+   0.0346,
+   -0.0112
+  ],
+  [
+   3.5,
+   0.0383,
+   -0.0199
+  ],
+  [
+   4.0,
+   0.0391,
+   -0.0255
+  ],
+  [
+   4.5,
+   0.0371,
+   -0.0277
+  ],
+  [
+   5.0,
+   0.0322,
+   -0.0267
+  ],
+  [
+   5.5,
+   0.0248,
+   -0.0228
+  ],
+  [
+   6.0,
+   0.0153,
+   -0.0164
+  ],
+  [
+   6.5,
+   0.0044,
+   -0.0081
+  ],
+  [
+   7.0,
+   -0.0071,
+   0.0013
+  ],
+  [
+   7.5,
+   -0.0183,
+   0.0111
+  ],
+  [
+   8.0,
+   -0.0285,
+   0.0204
+  ],
+  [
+   8.5,
+   -0.0368,
+   0.0284
+  ],
+  [
+   9.0,
+   -0.0426,
+   0.0346
+  ],
+  [
+   9.5,
+   -0.0453,
+   0.0383
+  ],
+  [
+   10.0,
+   -0.0447,
+   0.0391
+  ],
+  [
+   10.5,
+   -0.0406,
+   0.0371
+  ],
+  [
+   11.0,
+   -0.0331,
+   0.0322
+  ],
+  [
+   11.5,
+   -0.0225,
+   0.0248
+  ],
+  [
+   12.0,
+   -0.0093,
+   0.0153
+  ],
+  [
+   12.5,
+   0.0059,
+   0.0044
+  ],
+  [
+   13.0,
+   0.0223,
+   -0.0071
+  ],
+  [
+   13.5,
+   0.0392,
+   -0.0183
+  ],
+  [
+   14.0,
+   0.0558,
+   -0.0285
+  ],
+  [
+   14.5,
+   0.0713,
+   -0.0368
+  ],
+  [
+   15.0,
+   0.085,
+   -0.0426
+  ],
+  [
+   15.5,
+   0.0964,
+   -0.0453
+  ],
+  [
+   16.0,
+   0.1049,
+   -0.0447
+  ],
+  [
+   16.5,
+   0.1102,
+   -0.0406
+  ],
+  [
+   17.0,
+   0.1122,
+   -0.0331
+  ],
+  [
+   17.5,
+   0.1108,
+   -0.0225
+  ],
+  [
+   18.0,
+   0.1062,
+   -0.0093
+  ],
+  [
+   18.5,
+   0.0987,
+   0.0059
+  ],
+  [
+   19.0,
+   0.0887,
+   0.0223
+  ],
+  [
+   19.5,
+   0.0766,
+   0.0392
+  ],
+  [
+   20.0,
+   0.0631,
+   0.0558
+  ],
+  [
+   20.5,
+   0.0488,
+   0.0713
+  ],
+  [
+   21.0,
+   0.0343,
+   0.085
+  ],
+  [
+   21.5,
+   0.0202,
+   0.0964
+  ],
+  [
+   22.0,
+   0.0073,
+   0.1049
+  ],
+  [
+   22.5,
+   -0.004,
+   0.1102
+  ],
+  [
+   23.0,
+   -0.0132,
+   0.1122
+  ],
+  [
+   23.5,
+   -0.0199,
+   0.1108
+  ],
+  [
+   24.0,
+   -0.0241,
+   0.1062
+  ]
+ ],
+ "wrong_clock_closure": 0.0
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 436" width="760" role="img" aria-labelledby="scale-t scale-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="scale-t">The corrections go from 0.004 to 758 mGal, so no single check can guard them all</title>
+<desc id="scale-d">Largest corrections in mGal: Free air 757.603, Rock slab 274.779, Latitude, between stations 33.505, Drift 0.155, Tide 0.110, Tripod 0.004.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="436" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The corrections go from 0.004 to 758 mGal, so no single check can guard them</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">all</text>
+<g transform="translate(0 78)">
+<path d="M210 0V232" stroke="#2a3036"/>
+<path d="M283.333 0V232" stroke="#2a3036"/>
+<path d="M356.667 0V232" stroke="#2a3036"/>
+<path d="M430 0V232" stroke="#2a3036"/>
+<path d="M503.333 0V232" stroke="#2a3036"/>
+<path d="M576.667 0V232" stroke="#2a3036"/>
+<path d="M650 0V232" stroke="#2a3036"/>
+<text x="210" y="252" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0.001</text>
+<text x="283.333" y="252" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0.01</text>
+<text x="356.667" y="252" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0.1</text>
+<text x="430" y="252" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">1</text>
+<text x="503.333" y="252" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">10</text>
+<text x="576.667" y="252" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">100</text>
+<text x="650" y="252" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">1,000</text>
+<text x="430" y="278" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">mGal, each step is ten times larger</text>
+<text x="20" y="25" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Free air</text>
+<rect class="breathe" x="210" y="8" width="431.2" height="24" rx="5" fill="#6ee7b7" fill-opacity=".85"/>
+<text x="649.159" y="25" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">757.603</text>
+<text x="20" y="63" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Rock slab</text>
+<rect class="breathe" x="210" y="46" width="398.9" height="24" rx="5" fill="#fb923c" fill-opacity=".85"/>
+<text x="616.859" y="63" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">274.779</text>
+<text x="20" y="101" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Latitude, between stations</text>
+<rect class="breathe" x="210" y="84" width="331.8" height="24" rx="5" fill="#c084fc" fill-opacity=".85"/>
+<text x="549.841" y="101" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">33.505</text>
+<text x="20" y="139" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Drift</text>
+<rect class="breathe" x="210" y="122" width="160.7" height="24" rx="5" fill="#f87171" fill-opacity=".85"/>
+<text x="378.686" y="139" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.155</text>
+<text x="20" y="177" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Tide</text>
+<rect class="breathe" x="210" y="160" width="149.6" height="24" rx="5" fill="#facc15" fill-opacity=".85"/>
+<text x="367.586" y="177" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.110</text>
+<text x="20" y="215" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Tripod</text>
+<rect class="breathe" x="210" y="198" width="41.7" height="24" rx="5" fill="#38bdf8" fill-opacity=".85"/>
+<text x="259.668" y="215" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.004</text>
+</g>
+<line x1="20" y1="382" x2="740" y2="382" stroke="#2a3036"/>
+<text x="20" y="402" font-size="13" fill="#b9c3ca">Chart of measured results. Each vertical line is ten times the one before. Largest value of each correction in the</text>
+<text x="20" y="420" font-size="13" fill="#b9c3ca">example survey.</text>
+</svg>
