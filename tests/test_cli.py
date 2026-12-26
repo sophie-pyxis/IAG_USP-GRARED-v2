@@ -70,9 +70,9 @@ def test_the_table_is_printed() -> None:
     # The same three facts: a correction, the source of the scatter, the slope of height.
     [
         # British English is the default of the repository.
-        ("en-GB", ["Earth tide", "measured at 3 places visited twice", "One metre of error in height"]),
+        ("en-GB", ["Earth tide", "measured at places visited twice", "Effect of one metre"]),
         # Brazilian Portuguese is the second language.
-        ("pt-BR", ["Maré terrestre", "medida em 3 locais visitados duas vezes", "Um metro de erro na altitude"]),
+        ("pt-BR", ["Maré terrestre", "medida em locais repetidos", "Efeito de um metro"]),
     ],
 )
 # One test per language.

@@ -58,6 +58,11 @@ pythonpath = ["tools"]
 # Long enough for a formula with its reason, short enough for two windows.
 line-length = 120
 
+# How the code is laid out.
+[tool.ruff.format]
+# One figure element per line, with its reason above it; the formatter would cut it into pieces without reasons.
+exclude = ["tools/build_docs.py"]
+
 # Which mistakes ruff looks for.
 [tool.ruff.lint]
 # Errors, unused names, import order, old syntax, likely bugs and needless complexity.

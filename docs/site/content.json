@@ -1,0 +1,100 @@
+{
+  "captions": [
+    [
+      "chain",
+      "The method in one figure. The last number is the only one that speaks about rock."
+    ],
+    [
+      "scale",
+      "Height dominates. A small error in a large correction is worse than forgetting a small one."
+    ],
+    [
+      "loop",
+      "Without the second visit nobody could tell drift from geology."
+    ],
+    [
+      "clock",
+      "The wrong clock moves the wave by six hours. Where the right tide rises, the wrong one still falls."
+    ],
+    [
+      "trap",
+      "The drift line passes through both base readings by construction, so closing proves nothing about the clock."
+    ],
+    [
+      "profile",
+      "Both curves come from the same readings. Terrain is not corrected, and on a summit that matters."
+    ],
+    [
+      "budget",
+      "The next hour of work should go to repeated readings and to height. The density needs a geological argument."
+    ],
+    [
+      "table_end",
+      "The numerical decision of this version. No number inside the tables changed."
+    ],
+    [
+      "checks",
+      "Refuse what cannot be right, warn about what is strange, and never guess."
+    ],
+    [
+      "context",
+      "The package needs no server, account or key."
+    ],
+    [
+      "modules",
+      "Checks, instrument, sky and Earth each have their own file."
+    ]
+  ],
+  "decisions": [
+    [
+      "0001",
+      "A package with tests, not a notebook.",
+      "A result that cannot be repeated is not a result.",
+      "0001-package-not-notebook"
+    ],
+    [
+      "0002",
+      "Decimal degrees and full timestamps.",
+      "The old format caused two errors.",
+      "0002-decimal-degrees-and-timestamps"
+    ],
+    [
+      "0003",
+      "Refuse a loop that does not close.",
+      "Drift has no solution without the return to base.",
+      "0003-refuse-bad-loops"
+    ],
+    [
+      "0004",
+      "Refuse the impossible, warn about the unlikely.",
+      "A closed loop hides most slips.",
+      "0004-refuse-or-warn"
+    ],
+    [
+      "0005",
+      "Stop at the end of the calibration table.",
+      "The factor of the last row was never measured.",
+      "0005-end-of-the-calibration-table"
+    ],
+    [
+      "0006",
+      "Keep the classic constants and say what they cost.",
+      "Old maps stay comparable.",
+      "0006-keep-the-classic-constants"
+    ],
+    [
+      "0007",
+      "Give every anomaly an uncertainty.",
+      "A number without one invites a contour that is not there.",
+      "0007-uncertainty-by-propagation"
+    ]
+  ],
+  "limits": [
+    "No terrain correction. Valleys and neighbouring peaks both make the simple Bouguer anomaly too low, most of all on a summit like the one in the example.",
+    "The height datum is the reader's responsibility. Satellite receivers give height above the ellipsoid, maps give height above sea level, and every metre between them is worth 0.197 mGal.",
+    "One loop per file and one straight drift line. Networks with several bases need a least-squares adjustment.",
+    "The tide has a fixed response of the solid Earth and no ocean loading, which matters near the coast.",
+    "Row 2400 of meter 965 looks 0.10 mGal too low, and meter 915 has a table of ones. Both keep their numbers and give a warning, because the sheets of the maker were not available.",
+    "The default uncertainties are assumptions. Replace them with your own."
+  ]
+}

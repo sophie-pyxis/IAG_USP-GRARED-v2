@@ -156,7 +156,7 @@ def reading_sigma(result: pd.DataFrame) -> tuple[float, int]:
         weight = 2 + 2 * change["f"] ** 2
         # Each pair estimates the same variance.
         squares.extend((change["observed_gravity"] ** 2 / weight).tolist())
-    # Without repeated stations there is no estimate, and zero would be a lie.
+    # Without a second visit there is no estimate, and zero would be a lie.
     if not squares:
         # Not a number spreads into any budget that uses it by mistake.
         return float("nan"), 0

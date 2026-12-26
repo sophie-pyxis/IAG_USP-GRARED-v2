@@ -43,7 +43,7 @@ def reduce_survey(data: pd.DataFrame, survey: Survey) -> pd.DataFrame:
     out["reading_mgal"] = to_mgal(loop[READINGS].mean(axis=1).to_numpy(), survey.meter, loop["station"].tolist())
     # Down from the tripod to the mark.
     out["tripod_correction"] = tripod(loop["instrument_height_m"].to_numpy())
-    # Moon and Sun lift the reading down or up, so their effect is given back.
+    # Moon and Sun push the reading up or down, so their effect is given back.
     out["tide"] = tide_mgal(out["latitude"], out["longitude"], out["altitude_m"], out["utc"])
     # What the meter would read at the mark, without Moon and Sun.
     corrected = out["reading_mgal"] + out["tripod_correction"] + out["tide"]

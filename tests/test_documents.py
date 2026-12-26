@@ -26,7 +26,7 @@ import words
 # The drawings and the page.
 from build_docs import build, results
 
-# The measurements.
+# The measurements behind every number.
 from study import study
 
 # The repository is the folder above tests/.
@@ -121,7 +121,7 @@ def test_the_other_numbers_of_the_readme_come_from_the_results_file() -> None:
         f"up to {found['beyond_table'][0]['error']:.2f} mGal off at reading 7050",
         # The rule of the field.
         f"is worth {found['constants']['per_metre']:.3f} mGal",
-        # The trap.
+        # The trap of the subject.
         f"the base still closes at {found['wrong_clock_closure']:.3f}",
     ]
     # The message lists the sentences that are not true any more.
@@ -158,10 +158,15 @@ def test_both_languages_of_a_document_hold_the_same_numbers(english: Path) -> No
 
     # The same numbers in both.
     assert digits(other) == digits(english)
+
+    # A lost section would also be a lost idea.
+    def headings(path: Path) -> int:
+        """Return the number of headings of a document."""
+        # Headings start with one or more hashes.
+        return len(re.findall(r"^#+ ", path.read_text(encoding="utf-8"), re.MULTILINE))
+
     # The same sections in both.
-    assert len(re.findall(r"^#+ ", other.read_text("utf-8"), re.M)) == len(
-        re.findall(r"^#+ ", english.read_text("utf-8"), re.M)
-    )
+    assert headings(other) == headings(english)
 
 
 # A reader without internet must see the whole page.

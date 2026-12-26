@@ -89,7 +89,7 @@ def to_mgal(counter: Column, meter: str, stations: list[object]) -> Column:
 # The numbers are kept, so the doubt must travel in another way.
 def _warn(rows: Column, meter: str, stations: list[object], identity: bool) -> None:
     """Warn when a reading depends on a table entry that cannot be trusted fully."""
-    # A factor of one everywhere means that nobody entered the real table.
+    # A factor of one everywhere may mean that nobody entered the real table.
     if identity:
         # The scale can be off by up to about seven per cent, as other meters show.
         words = f"the table of meter {meter} has a factor of 1 everywhere: results are in counter units"

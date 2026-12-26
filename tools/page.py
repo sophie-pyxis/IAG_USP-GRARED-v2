@@ -79,8 +79,8 @@ def _t(text: str) -> str:
 # The simulator is written once, in English, and translated text by text.
 def _markup(html: str) -> str:
     """Translate the visible texts and the labels of a piece of HTML."""
-    # Scripts and comments are not visible, so the first group keeps them whole.
-    parts = re.compile(r"(<script.*?</script>|<!--.*?-->)|>([^<]*[^<\s][^<]*)(?=<)", re.DOTALL)
+    # Scripts, styles and comments are not visible, so the first group keeps them whole.
+    parts = re.compile(r"(<script.*?</script>|<style.*?</style>|<!--.*?-->)|>([^<]*[^<\s][^<]*)(?=<)", re.DOTALL)
     # Line breaks in the source mean nothing in HTML, so they are not part of the sentence.
     html = parts.sub(lambda m: m[1] or ">" + _around(m[2]), html)
     # Labels for screen readers are texts too.

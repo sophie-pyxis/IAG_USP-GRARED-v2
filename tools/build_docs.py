@@ -86,13 +86,13 @@ SHADES = {
 BEDS = [
     # Soil and weathered rock.
     (300, 128, "#3f5b3a"),
-    # Sandstone.
+    # Sandstone, warm and light.
     (316, 116, "#b9814d"),
-    # Shale.
+    # Shale, darker because of its clay.
     (340, 98, "#7d5a45"),
-    # Limestone.
+    # Limestone, the palest bed.
     (364, 80, "#a98f6b"),
-    # Old sandstone.
+    # An older and harder sandstone.
     (390, 60, "#6d4634"),
     # Basement of crystalline rock.
     (418, 40, "#3b2a35"),
@@ -184,23 +184,15 @@ def _rock(figure: Figure, chance: random.Random) -> None:
 def _crew(figure: Figure) -> None:
     """Draw the meter on its tripod and the geophysicist who reads it."""
     # The legs of the tripod stand on the crest of the hill.
-    figure.raw(
-        '<path d="M284 176L300 146 316 174M300 146V176" stroke="#d7dee3" stroke-width="3.4" fill="none" stroke-linecap="round"/>'
-    )
+    figure.raw('<path d="M284 176L300 146 316 174M300 146V176" stroke="#d7dee3" stroke-width="3.4" fill="none" stroke-linecap="round"/>')
     # The box of the meter.
-    figure.raw(
-        '<rect x="279" y="104" width="42" height="44" rx="7" fill="#10181c" stroke="#6ee7b7" stroke-width="2.6"/>'
-    )
+    figure.raw('<rect x="279" y="104" width="42" height="44" rx="7" fill="#10181c" stroke="#6ee7b7" stroke-width="2.6"/>')
     # The spring is a zigzag, as in a textbook, and it moves slowly as with the tide.
-    figure.raw(
-        '<g class="float"><path d="M300 112l-6 3 12 4-12 4 12 4-6 3" fill="none" stroke="#6ee7b7" stroke-width="2"/>'
-    )
+    figure.raw('<g class="float"><path d="M300 112l-6 3 12 4-12 4 12 4-6 3" fill="none" stroke="#6ee7b7" stroke-width="2"/>')
     # The mass hangs at its end.
     figure.raw('<circle cx="300" cy="136" r="5" fill="#facc15"/></g>')
     # The person who reads the dial, seen from the side.
-    figure.raw(
-        '<path d="M350 182l5-28 6-18 11 2 4 22 1 24h-8l-4-20-6 19z" fill="#1d2b4d" stroke="#a9bbe0" stroke-width="1.4"/>'
-    )
+    figure.raw('<path d="M350 182l5-28 6-18 11 2 4 22 1 24h-8l-4-20-6 19z" fill="#1d2b4d" stroke="#a9bbe0" stroke-width="1.4"/>')
     # The arm reaches for the meter.
     figure.raw('<path d="M364 146l-18 6-20-12" stroke="#a9bbe0" stroke-width="4" fill="none" stroke-linecap="round"/>')
     # The head with a helmet.
@@ -277,7 +269,7 @@ def chain(data: dict[str, Any]) -> Figure:
     size = {name: values["summit"] for name, values in data["sizes"].items()}
     # The title carries the answer of the example.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "chain",
         # The finding with its number.
         f"Six corrections turn a dial reading into a Bouguer anomaly of −{abs(size['bouguer_anomaly']):.1f} mGal",
@@ -297,58 +289,15 @@ def chain(data: dict[str, Any]) -> Figure:
     # The table belongs to one instrument.
     figure.box("table", 40, 114, 300, 66, "core", "Calibration table", "counter units become mGal", icon="chart")
     # Three small effects of instrument and sky.
-    figure.box(
-        "small",
-        40,
-        228,
-        300,
-        84,
-        "core",
-        "Tripod, tide and drift",
-        "effects of the instrument, the Moon and the day",
-        icon="clock",
-    )
+    figure.box("small", 40, 228, 300, 84, "core", "Tripod, tide and drift", "effects of the instrument, the Moon and the day", icon="clock")
     # The first value that has a meaning outside this survey.
-    figure.box(
-        "observed",
-        40,
-        360,
-        300,
-        66,
-        "data",
-        "Observed gravity",
-        f"{size['observed_gravity']:,.3f} mGal",
-        icon="database",
-    )
+    figure.box("observed", 40, 360, 300, 66, "data", "Observed gravity", f"{size['observed_gravity']:,.3f} mGal", icon="database")
     # Latitude and height.
-    figure.box(
-        "smooth",
-        420,
-        360,
-        300,
-        66,
-        "core",
-        "Smooth Earth and free air",
-        "latitude and height are removed",
-        icon="globe",
-    )
+    figure.box("smooth", 420, 360, 300, 66, "core", "Smooth Earth and free air", "latitude and height are removed", icon="globe")
     # The first anomaly.
-    figure.box(
-        "fa", 420, 474, 300, 66, "gold", "Free-air anomaly", f"+{size['free_air_anomaly']:.3f} mGal", icon="graph"
-    )
+    figure.box("fa", 420, 474, 300, 66, "gold", "Free-air anomaly", f"+{size['free_air_anomaly']:.3f} mGal", icon="graph")
     # The second anomaly closes the chain on the left.
-    figure.box(
-        "ba",
-        40,
-        566,
-        300,
-        66,
-        "gold",
-        "Bouguer anomaly",
-        f"−{abs(size['bouguer_anomaly']):.3f} mGal",
-        icon="layers",
-        focus=True,
-    )
+    figure.box("ba", 40, 566, 300, 66, "gold", "Bouguer anomaly", f"−{abs(size['bouguer_anomaly']):.3f} mGal", icon="layers", focus=True)
     # Counter units go into the table.
     figure.arrow("dial", "table", "1,761.40 units")
     # Relative values come out.
@@ -391,9 +340,9 @@ def scale(data: dict[str, Any]) -> Figure:
     ]
     # The title carries both ends of the scale.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "scale",
-        # The finding.
+        # The finding, as a sentence.
         f"The corrections go from {rows[-1][1]:.3f} to {rows[0][1]:.0f} mGal, so no single check can guard them all",
         # Kind of figure.
         "Chart of measured results",
@@ -443,9 +392,7 @@ def scale(data: dict[str, Any]) -> Figure:
 def ring(figure: Figure, x: float, y: float, kind: str) -> None:
     """Draw one measured point."""
     # The dark middle keeps the line behind it visible.
-    figure.raw(
-        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{BACKGROUND}" stroke="{KINDS[kind]}" stroke-width="2.4"/>'
-    )
+    figure.raw(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{BACKGROUND}" stroke="{KINDS[kind]}" stroke-width="2.4"/>')
 
 
 # The trap of the subject, as two curves.
@@ -455,9 +402,9 @@ def clock(data: dict[str, Any]) -> Figure:
     wrong, none = cost(data, "Clock with"), cost(data, "Tide ignored")
     # The title compares them.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "clock",
-        # The finding.
+        # The finding, as a sentence.
         f"A wrong clock costs {wrong:.3f} mGal, more than no tide correction at all ({none:.3f} mGal)",
         # Kind of figure.
         "Chart of measured results",
@@ -505,9 +452,9 @@ def trap(data: dict[str, Any]) -> Figure:
     wrong = cost(data, "Clock with")
     # The title is the lesson.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "trap",
-        # The finding.
+        # The finding, as a sentence.
         f"The loop closes at {data['wrong_clock_closure']:.3f} mGal even when the clock is wrong",
         # Kind of figure.
         "Before and after",
@@ -517,7 +464,7 @@ def trap(data: dict[str, Any]) -> Figure:
         "With UTC minus 3 the base closes at zero and the map is right. With UTC plus 3 the base also closes at zero, but "
         # Second half of the description.
         f"the anomalies are wrong by up to {wrong:.3f} mGal.",
-        # Four rows.
+        # Room for four rows.
         height=430,
     )
     # Left edge, name, offset, kind and end of the story of each column.
@@ -534,10 +481,8 @@ def trap(data: dict[str, Any]) -> Figure:
         # The tide follows the clock.
         figure.box(f"{name}2", x, 112, 330, 64, "core", "Tide for that hour", "Longman formulas", icon="globe")
         # The line absorbs whatever both base readings show.
-        figure.box(
-            f"{name}3", x, 224, 330, 74, "data", "Drift line through the base", "base closes at 0.000 mGal", icon="tick"
-        )
-        # The result.
+        figure.box(f"{name}3", x, 224, 330, 74, "data", "Drift line through the base", "base closes at 0.000 mGal", icon="tick")
+        # The end of each story.
         figure.box(f"{name}4", x, 346, 330, 74, kind, end, detail, icon="warning" if name == "Wrong" else "shield")
         # Hours go into the formulas.
         figure.arrow(f"{name}1", f"{name}2", "universal time")
@@ -558,9 +503,9 @@ def profile(data: dict[str, Any]) -> Figure:
     first, last = rows[0], rows[-1]
     # The title says what the two curves show together.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "profile",
-        # The finding.
+        # The finding, as a sentence.
         "Free air climbs with the hill and Bouguer falls, as over a mountain with a deep and light root",
         # Kind of figure.
         "Chart of measured results",
@@ -573,7 +518,7 @@ def profile(data: dict[str, Any]) -> Figure:
         # Plot and axis.
         height=360,
     )
-    # Plot area.
+    # Place and size of the plot area.
     x, y, w, h = 70.0, 40.0, 660.0, 250.0
     # Marks across, every 500 metres.
     across = [(height / 2500, f"{height:,}") for height in range(0, 2501, 500)]
@@ -625,9 +570,9 @@ def budget(data: dict[str, Any]) -> Figure:
     measured = math.sqrt(sum(share[name] ** 2 for name, _, _ in names))
     # The title gives both facts.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "budget",
-        # The finding.
+        # The finding, as a sentence.
         f"Density adds {share['density']:.1f} mGal of doubt at the summit; all measurements together add {measured:.2f}",
         # Kind of figure.
         "Chart of the error budget",
@@ -635,7 +580,7 @@ def budget(data: dict[str, Any]) -> Figure:
         "One bar per measured input: its share of one sigma of the Bouguer anomaly, in mGal. Density, ±0.1 g/cm³, is off this scale.",
         # The numbers in words.
         "Shares in mGal: " + ", ".join(f"{label} {share[name]:.3f}" for name, label, _ in names) + ".",
-        # Seven bars.
+        # Room for seven bars.
         height=246,
     )
     # Label, value, shown text and colour of each bar.
@@ -653,9 +598,9 @@ def table_end(data: dict[str, Any]) -> Figure:
     worst = data["beyond_table"][0]
     # The title carries the size of the error.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "table_end",
-        # The finding.
+        # The finding, as a sentence.
         f"Past the end of its table, version 2.0.0 used an invented factor: about {worst['error']:.1f} mGal off, without a word",
         # Kind of figure.
         "Failure and recovery",
@@ -665,39 +610,21 @@ def table_end(data: dict[str, Any]) -> Figure:
         f"Before: reading 7050 of meter {worst['meter']} took the placeholder factor 1.0 and gave {worst['old']:,.2f} mGal. "
         # The second path in words.
         f"The last measured factor would give {worst['likely']:,.2f}. Now the reading is refused.",
-        # Four rows.
+        # Room for four rows.
         height=430,
     )
     # The input is the same for both.
-    figure.box(
-        "reading", 230, 0, 300, 64, "source", "Reading 7050", f"meter {worst['meter']}, table ends at 7000", icon="file"
-    )
+    figure.box("reading", 230, 0, 300, 64, "source", "Reading 7050", f"meter {worst['meter']}, table ends at 7000", icon="file")
     # The old path on the left.
-    figure.box(
-        "old", 30, 122, 320, 74, "risk", "Version 2.0.0", "last row has factor 1.0, only a placeholder", icon="warning"
-    )
+    figure.box("old", 30, 122, 320, 74, "risk", "Version 2.0.0", "last row has factor 1.0, only a placeholder", icon="warning")
     # The new path on the right.
     figure.box("new", 410, 122, 320, 74, "control", "Version 2.1.0", "no measured factor, no number", icon="shield")
     # What the old one printed.
-    figure.box(
-        "value", 30, 244, 320, 64, "data", f"{worst['old']:,.2f} mGal", "looks like any other result", icon="chart"
-    )
+    figure.box("value", 30, 244, 320, 64, "data", f"{worst['old']:,.2f} mGal", "looks like any other result", icon="chart")
     # What the new one says.
-    figure.box(
-        "refused", 410, 244, 320, 64, "gold", "Refused, with its line", "outside the calibration range", icon="tick"
-    )
+    figure.box("refused", 410, 244, 320, 64, "gold", "Refused, with its line", "outside the calibration range", icon="tick")
     # The consequence of the old path.
-    figure.box(
-        "map",
-        30,
-        356,
-        320,
-        64,
-        "risk",
-        "A step in the map",
-        f"{worst['likely']:,.2f} with the last factor",
-        icon="graph",
-    )
+    figure.box("map", 30, 356, 320, 64, "risk", "A step in the map", f"{worst['likely']:,.2f} with the last factor", icon="graph")
     # The way out of the new path.
     figure.box("reset", 410, 356, 320, 64, "app", "Ask for the maker's sheet", "it may have more rows", icon="retry")
     # Both paths start at the same reading.
@@ -721,9 +648,9 @@ def checks() -> Figure:
     """Draw how an input becomes a refusal, a warning or a result."""
     # The title is the rule.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "checks",
-        # The finding.
+        # The finding, as a sentence.
         "An impossible input stops the work, and an unlikely one gets a warning beside the result",
         # Kind of figure.
         "Decision",
@@ -733,43 +660,19 @@ def checks() -> Figure:
         "Three questions: is every cell possible, does the loop close, is anything unlikely. The first two lead to a "
         # Second half of the description.
         "refusal with line numbers, the third to a warning.",
-        # Four rows.
+        # Room for four rows.
         height=440,
     )
     # The file as it came from the field.
     figure.box("file", 30, 0, 330, 60, "source", "Survey file", "one line per reading", icon="file")
     # Cells: empty, text, limits, dates, three readings.
-    figure.box(
-        "cells",
-        30,
-        116,
-        330,
-        74,
-        "control",
-        "Is every cell possible?",
-        "numbers, units, dates, readings that agree",
-        icon="shield",
-    )
+    figure.box("cells", 30, 116, 330, 74, "control", "Is every cell possible?", "numbers, units, dates, readings that agree", icon="shield")
     # The loop: order and return to base.
-    figure.box(
-        "loop", 30, 246, 330, 74, "control", "Does the loop close?", "time order, same base at both ends", icon="retry"
-    )
+    figure.box("loop", 30, 246, 330, 74, "control", "Does the loop close?", "time order, same base at both ends", icon="retry")
     # Things that are strange but possible.
-    figure.box(
-        "odd", 30, 374, 330, 62, "control", "Is something unlikely?", "clock, base, doubtful table row", icon="clock"
-    )
+    figure.box("odd", 30, 374, 330, 62, "control", "Is something unlikely?", "clock, base, doubtful table row", icon="clock")
     # The end without a number.
-    figure.box(
-        "refuse",
-        480,
-        116,
-        250,
-        204,
-        "risk",
-        "SurveyError",
-        "names each line and the reason, up to ten at once; no result is written",
-        icon="warning",
-    )
+    figure.box("refuse", 480, 116, 250, 204, "risk", "SurveyError", "names each line and the reason, up to ten at once; no result is written", icon="warning")
     # The end with a number; the words tell both cases.
     figure.box("result", 480, 374, 250, 62, "gold", "Result", "clean, or with SurveyWarning", icon="tick")
     # The table is read as it is.
@@ -795,9 +698,9 @@ def loop(data: dict[str, Any]) -> Figure:
     day = data["loop"]
     # The title explains why the crew drives back.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "loop",
-        # The finding.
+        # The finding, as a sentence.
         f"The second visit to the base is what reveals {day['closing_error']:.3f} mGal of drift",
         # Kind of figure.
         "Sequence",
@@ -807,16 +710,11 @@ def loop(data: dict[str, Any]) -> Figure:
         f"The crew reads the base, visits the stations, returns to the base after {day['hours']:.1f} hours, and gives all "
         # Second half of the description.
         "readings to GRARED, which shares the closing error along the day.",
-        # Eight rows.
+        # Room for eight events.
         height=460,
     )
     # Four columns, from the people to the program.
-    actors = [
-        ("crew", "Crew and meter", "person"),
-        ("base", "Base", "data"),
-        ("hill", "Stations", "source"),
-        ("code", "GRARED", "core"),
-    ]
+    actors = [("crew", "Crew and meter", "person"), ("base", "Base", "data"), ("hill", "Stations", "source"), ("code", "GRARED", "core")]
     # One row per event, in time order.
     events = [
         # The day starts at the known mark.
@@ -847,9 +745,9 @@ def context() -> Figure:
     """Draw the people and things around the package."""
     # The title says what is not needed.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "context",
-        # The finding.
+        # The finding, as a sentence.
         "One file goes in, one table comes out, and nothing leaves the computer",
         # Kind of figure.
         "Context (C4, level 1)",
@@ -859,18 +757,16 @@ def context() -> Figure:
         "A geophysicist gives a survey file and parameters to GRARED and receives a table. The calibration tables of 14 "
         # Second half of the description.
         "meters are inside the package. Maps are drawn in another program.",
-        # Three rows.
+        # Room for three rows.
         height=400,
     )
     # The boundary of the computer.
     figure.frame(20, 110, 720, 170, "Your computer, no network", "external")
     # The person who asks.
     figure.box("person", 260, 0, 240, 64, "person", "Geophysicist", "knows the base and the clock", icon="person")
-    # The package.
-    figure.box(
-        "grared", 260, 160, 240, 84, "core", "GRARED", "command line and Python function", icon="code", focus=True
-    )
-    # The input.
+    # This package, in the middle.
+    figure.box("grared", 260, 160, 240, 84, "core", "GRARED", "command line and Python function", icon="code", focus=True)
+    # The input from the field.
     figure.box("csv", 40, 166, 150, 72, "source", "Survey file", "CSV", icon="file")
     # The knowledge about the instruments.
     figure.box("tables", 570, 166, 150, 72, "data", "14 tables", "one per meter", icon="database")
@@ -893,9 +789,9 @@ def modules() -> Figure:
     """Draw the files of the package and who calls whom."""
     # The title is the design rule.
     figure = Figure(
-        # File name.
+        # File name, and prefix of the ids inside.
         "modules",
-        # The finding.
+        # The finding, as a sentence.
         "The formulas never read a file, so each one can be tested with three numbers",
         # Kind of figure.
         "Components (C4, level 3)",
@@ -905,7 +801,7 @@ def modules() -> Figure:
         "The command line calls reduction and uncertainty. Reduction calls survey for the checks, then calibration, "
         # Second half of the description.
         "tide and corrections. Calibration reads the tables.",
-        # Four rows.
+        # Room for four rows.
         height=440,
     )
     # Everything that another program can import.
@@ -915,16 +811,14 @@ def modules() -> Figure:
     # The budget uses the reduction.
     figure.box("uncertainty", 500, 130, 230, 66, "core", "uncertainty.py", "how sure are we?", icon="chart")
     # The order of the steps.
-    figure.box(
-        "reduction", 200, 130, 220, 66, "core", "reduction.py", "the order of the steps", icon="graph", focus=True
-    )
-    # Input checks.
+    figure.box("reduction", 200, 130, 220, 66, "core", "reduction.py", "the order of the steps", icon="graph", focus=True)
+    # Input checks come first.
     figure.box("survey", 30, 252, 160, 74, "control", "survey.py", "every cell checked", icon="shield")
-    # The instrument.
+    # What belongs to the instrument.
     figure.box("calibration", 210, 252, 170, 74, "core", "calibration.py", "counter to mGal", icon="key")
-    # The Moon.
+    # What belongs to the sky.
     figure.box("tide", 400, 252, 150, 74, "core", "tide.py", "Moon and Sun", icon="globe")
-    # The Earth.
+    # What belongs to the Earth.
     figure.box("corrections", 566, 252, 172, 74, "core", "corrections.py", "height and latitude", icon="layers")
     # The only file that is read.
     figure.box("csv", 195, 370, 200, 54, "data", "calibration.csv", icon="database")
@@ -959,104 +853,8 @@ def figures(data: dict[str, Any]) -> dict[str, str]:
     return {figure.name: figure.svg() for figure in drawn}
 
 
-# Figures in reading order, with what to take from each one.
-CAPTIONS = [
-    # The method.
-    ("chain", "The method in one figure. The last number is the only one that speaks about rock."),
-    # The sizes.
-    ("scale", "Height dominates. A small error in a large correction is worse than forgetting a small one."),
-    # The field day.
-    ("loop", "Without the second visit nobody could tell drift from geology."),
-    # The trap as curves.
-    ("clock", "The wrong clock moves the wave by six hours. Where the right tide rises, the wrong one still falls."),
-    # The trap as a check that passes.
-    (
-        "trap",
-        "The drift line passes through both base readings by construction, so closing proves nothing about the clock.",
-    ),
-    # The result.
-    ("profile", "Both curves come from the same readings. Terrain is not corrected, and on a summit that matters."),
-    # The uncertainty.
-    (
-        "budget",
-        "The next hour of work should go to repeated readings and to height. The density needs a geological argument.",
-    ),
-    # The defect.
-    ("table_end", "The numerical decision of this version. No number inside the tables changed."),
-    # The rules for inputs.
-    ("checks", "Refuse what cannot be right, warn about what is strange, and never guess."),
-    # The outside view.
-    ("context", "The package needs no server, account or key."),
-    # The inside view.
-    ("modules", "Checks, instrument, sky and Earth each have their own file."),
-]
-# Decisions: number, choice, reason and file.
-DECISIONS = [
-    # The founding decision.
-    (
-        "0001",
-        "A package with tests, not a notebook.",
-        "A result that cannot be repeated is not a result.",
-        "0001-package-not-notebook",
-    ),
-    # The input format.
-    (
-        "0002",
-        "Decimal degrees and full timestamps.",
-        "The old format caused two errors.",
-        "0002-decimal-degrees-and-timestamps",
-    ),
-    # The loop.
-    (
-        "0003",
-        "Refuse a loop that does not close.",
-        "Drift has no solution without the return to base.",
-        "0003-refuse-bad-loops",
-    ),
-    # The reading of the input.
-    (
-        "0004",
-        "Refuse the impossible, warn about the unlikely.",
-        "A closed loop hides most slips.",
-        "0004-refuse-or-warn",
-    ),
-    # The end of the table.
-    (
-        "0005",
-        "Stop at the end of the calibration table.",
-        "The factor of the last row was never measured.",
-        "0005-end-of-the-calibration-table",
-    ),
-    # The constants.
-    (
-        "0006",
-        "Keep the classic constants and say what they cost.",
-        "Old maps stay comparable.",
-        "0006-keep-the-classic-constants",
-    ),
-    # The uncertainty.
-    (
-        "0007",
-        "Give every anomaly an uncertainty.",
-        "A number without one invites a contour that is not there.",
-        "0007-uncertainty-by-propagation",
-    ),
-]
-# What the reader must know before using the numbers.
-LIMITS = [
-    # The largest missing correction.
-    "No terrain correction. Valleys and neighbouring peaks both make the simple Bouguer anomaly too low, most of all on a summit like the one in the example.",
-    # The height.
-    "The height datum is the reader's responsibility. Satellite receivers give height above the ellipsoid, maps give height above sea level, and every metre between them is worth 0.197 mGal.",
-    # The loop.
-    "One loop per file and one straight drift line. Networks with several bases need a least-squares adjustment.",
-    # The tide.
-    "The tide has a fixed response of the solid Earth and no ocean loading, which matters near the coast.",
-    # The table.
-    "Row 2400 of meter 965 looks 0.10 mGal too low, and meter 915 has a table of ones. Both keep their numbers and give a warning, because the sheets of the maker were not available.",
-    # The budget.
-    "The default uncertainties are assumptions. Replace them with your own.",
-]
+# Captions, decisions and limits are sentences and not code, so they have a file that an editor can open.
+CONTENT = json.loads((ROOT / "docs" / "site" / "content.json").read_text(encoding="utf-8"))
 # Source files in reading order; checks and command line are read on GitHub, because they hold no physics.
 CODE = ["reduction", "corrections", "tide", "calibration", "uncertainty"]
 
@@ -1068,48 +866,25 @@ def site(data: dict[str, Any]) -> str:
     wrong, none, tide = cost(data, "Clock with"), cost(data, "Tide ignored"), data["tide"]
     # Headline numbers: value, meaning and source.
     numbers = [
-        # The trap.
-        (
-            f"{wrong:.3f} mGal",
-            "error of a lost minus sign in the UTC offset, while the loop closes at 0.000",
-            "docs/results.json",
-        ),
+        # The trap of the subject.
+        (f"{wrong:.3f} mGal", "error of a lost minus sign in the UTC offset, while the loop closes at 0.000", "docs/results.json"),
         # The proof of the tide.
-        (
-            f"{tide['typical']:.4f} mGal",
-            f"typical difference to an independent ephemeris, {tide['points']} places and dates",
-            "tests/test_tide.py",
-        ),
+        (f"{tide['typical']:.4f} mGal", f"typical difference to an independent ephemeris, {tide['points']} places and dates", "tests/test_tide.py"),
         # The rule of the field.
-        (
-            f"{data['constants']['per_metre']:.3f} mGal",
-            "effect of one metre of height on the Bouguer anomaly",
-            "tests/test_reduction.py",
-        ),
+        (f"{data['constants']['per_metre']:.3f} mGal", "effect of one metre of height on the Bouguer anomaly", "tests/test_reduction.py"),
         # The promise of the rewrite.
         ("57 surveys", "give the same numbers as version 2.0.0", "tests/test_golden.py"),
     ]
     # One row per mistake, largest first, as in the file.
     mistakes = [[row["mistake"], f"{row['error']:.3f}"] for row in data["mistakes"]]
     # One row per meter; version 2.1.0 refuses all of them.
-    ends = [
-        [row["meter"], f"{row['old']:.2f}", f"{row['likely']:.2f}", f"{row['error']:.2f}"]
-        for row in data["beyond_table"]
-    ]
+    ends = [[row["meter"], f"{row['old']:.2f}", f"{row['likely']:.2f}", f"{row['error']:.2f}"] for row in data["beyond_table"]]
     # Caption, column names and rows of both tables.
     tables = [
         # What each mistake costs.
-        (
-            "One mistake at a time: largest error in the Bouguer anomaly of the example",
-            ["Mistake", "Error, mGal"],
-            mistakes,
-        ),
+        ("One mistake at a time: largest error in the Bouguer anomaly of the example", ["Mistake", "Error, mGal"], mistakes),
         # What the old end of the table cost.
-        (
-            "Reading 7050, above the calibration table, in mGal",
-            ["Meter", "Version 2.0.0", "With the last factor", "Difference"],
-            ends,
-        ),
+        ("Reading 7050, above the calibration table, in mGal", ["Meter", "Version 2.0.0", "With the last factor", "Difference"], ends),
     ]
     # Problem and answer for a reader with one minute.
     lead = (
@@ -1128,22 +903,20 @@ def site(data: dict[str, Any]) -> str:
         lead=lead,
         # Link at the top.
         repo=REPO,
-        # Opening scene.
+        # The scene that opens the page.
         hero="hero",
         # Cards with the headline numbers.
         numbers=numbers,
         # Figures with captions.
-        figures=CAPTIONS,
+        figures=[(name, caption) for name, caption in CONTENT["captions"]],
         # Paths from the root of the repository.
         code=[f"src/grared/{name}.py" for name in CODE],
         # Both result tables.
         results=tables,
         # Limits in plain sight.
-        limits=LIMITS,
+        limits=CONTENT["limits"],
         # Links go to the records on GitHub.
-        decisions=[
-            (number, choice, why, f"{REPO}/blob/main/docs/adr/{file}.md") for number, choice, why, file in DECISIONS
-        ],
+        decisions=[(number, choice, why, f"{REPO}/blob/main/docs/adr/{file}.md") for number, choice, why, file in CONTENT["decisions"]],
         # Title over the simulator.
         simulator_title="Try to fool the loop",
     )
@@ -1171,7 +944,7 @@ def build(data: dict[str, Any]) -> dict[Path, str]:
 # The command line version, used by the docs task.
 def main() -> int:
     """Write figures and page in both languages, and list what has no translation."""
-    # Numbers first.
+    # Numbers come before drawings.
     data = results()
     # English is the default, Portuguese the second language.
     for code in words.LANGUAGES:

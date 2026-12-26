@@ -38,53 +38,79 @@ from .survey import Survey
 # The error budget and its inputs.
 from .uncertainty import Sigma, reading_sigma, uncertainty_budget
 
-# Corrections in the order in which they are applied: column, then name and reason in both languages.
+# Corrections in the order in which they are applied: column, name and what the correction answers.
 CHAIN = [
     # Millimetres to centimetres of tripod.
-    (
-        "tripod_correction",
-        ("Instrument height", "Altura do aparelho"),
-        ("the tripod lifts the meter", "o tripé levanta o aparelho"),
-    ),
+    ("tripod_correction", "Instrument height", "the tripod lifts the meter off the mark"),
     # Moon and Sun.
-    ("tide", ("Earth tide", "Maré terrestre"), ("Moon and Sun pull the reading", "Lua e Sol puxam a leitura")),
+    ("tide", "Earth tide", "Moon and Sun pull the reading up and down"),
     # Subtracted, as the only effect of the instrument over time.
-    ("drift", ("Instrument drift", "Deriva do aparelho"), ("the spring changes with time", "a mola muda com o tempo")),
+    ("drift", "Instrument drift", "the spring of the meter changes during the day"),
     # The largest number of all.
-    ("normal_gravity", ("Normal gravity", "Gravidade normal"), ("a smooth, spinning Earth", "uma Terra lisa que gira")),
+    ("normal_gravity", "Normal gravity", "a smooth Earth is wider and faster at the equator"),
     # The largest number that differs between neighbours.
-    (
-        "free_air_correction",
-        ("Free air", "Ar livre"),
-        ("the station is farther from the centre", "a estação está mais longe do centro"),
-    ),
+    ("free_air_correction", "Free air", "a higher station is farther from the centre"),
     # The largest choice of the geophysicist.
-    (
-        "bouguer_correction",
-        ("Bouguer slab", "Placa de Bouguer"),
-        ("rock above sea level pulls too", "a rocha acima do mar também puxa"),
-    ),
+    ("bouguer_correction", "Bouguer slab", "rock between sea level and the station pulls too"),
 ]
-# Sources of uncertainty in Portuguese; in English the names of the columns are clear enough.
-SOURCES = {
+# The explanation in Portuguese; a missing sentence stops the test of the second language.
+PORTUGUESE = {
+    # Heading of the first list.
+    "Corrections at the highest station": "Correções na estação mais alta",
+    # Name of the first correction, also a source of uncertainty.
+    "Instrument height": "Altura do aparelho",
+    # Reason of the first correction.
+    "the tripod lifts the meter off the mark": "o tripé levanta o aparelho acima do marco",
+    # Name of the second correction.
+    "Earth tide": "Maré terrestre",
+    # Reason of the second correction.
+    "Moon and Sun pull the reading up and down": "Lua e Sol puxam a leitura para cima e para baixo",
+    # Name of the third correction.
+    "Instrument drift": "Deriva do aparelho",
+    # Reason of the third correction.
+    "the spring of the meter changes during the day": "a mola do aparelho muda ao longo do dia",
+    # Name of the fourth correction.
+    "Normal gravity": "Gravidade normal",
+    # Reason of the fourth correction.
+    "a smooth Earth is wider and faster at the equator": "uma Terra lisa é mais larga e mais rápida no equador",
+    # Name of the fifth correction.
+    "Free air": "Ar livre",
+    # Reason of the fifth correction.
+    "a higher station is farther from the centre": "uma estação mais alta fica mais longe do centro",
+    # Name of the sixth correction.
+    "Bouguer slab": "Placa de Bouguer",
+    # Reason of the sixth correction.
+    "rock between sea level and the station pulls too": "a rocha entre o nível do mar e a estação também puxa",
+    # First answer of the reduction.
+    "Free-air anomaly": "Anomalia ar-livre",
+    # Second answer of the reduction.
+    "Bouguer anomaly": "Anomalia Bouguer",
+    # Heading of the second list.
+    "Uncertainty of that Bouguer anomaly, one sigma": "Incerteza dessa anomalia Bouguer, um sigma",
+    # Root of the sum of squares.
+    "total bouguer": "total",
+    # Choice of the slab.
+    "density": "densidade",
     # Scatter of the dial.
     "reading": "leitura",
+    # Height, as it acts on the Bouguer anomaly.
+    "altitude bouguer": "altitude",
     # Factor of the table.
     "calibration": "calibração",
-    # Tide model.
-    "tide": "maré",
-    # Ruler and tripod.
-    "instrument_height": "altura do aparelho",
     # Known value of the base.
     "base": "base",
     # Position to the north.
     "latitude": "latitude",
-    # Height, as it acts on the Bouguer anomaly.
-    "altitude_bouguer": "altitude",
-    # Choice of the slab.
-    "density": "densidade",
-    # Root of the sum of squares.
-    "total_bouguer": "total",
+    # What the model does not know.
+    "tide": "maré",
+    # Ruler and tripod.
+    "instrument height": "altura do aparelho",
+    # The scatter comes from the survey itself.
+    "Scatter of one reading, measured at places visited twice": "Dispersão de uma leitura, medida em locais repetidos",
+    # Nobody measured the scatter.
+    "Scatter of one reading, assumed": "Dispersão de uma leitura, suposta",
+    # The one number to remember in the field.
+    "Effect of one metre of error in height": "Efeito de um metro de erro na altitude",
 }
 
 
@@ -116,67 +142,53 @@ def _options() -> argparse.ArgumentParser:
 
 
 # The answer to "what did each step do, and how sure are we?".
-def _explanation(data: pd.DataFrame, result: pd.DataFrame, survey: Survey, portuguese: bool) -> str:
+def _explanation(data: pd.DataFrame, result: pd.DataFrame, survey: Survey, language: str) -> str:
     """Return the size of each correction and the error budget as text, in one of two languages."""
 
-    # Both languages stand side by side, so that nobody changes only one.
-    def say(english: str, other: str) -> str:
-        """Return the text in the chosen language."""
-        # Decimal points stay in both, because the table above has them too.
-        return other if portuguese else english
+    # Numbers keep the decimal point in both languages, because the table above has it too.
+    def row(name: str, value: float, why: str = "") -> str:
+        """Return one line of a list, translated when needed."""
+        # The dictionary is asked only for the second language.
+        words = [PORTUGUESE[text] if text and language == "pt-BR" else text for text in (name, why)]
+        # Fixed widths keep the decimal points in one column.
+        return f"  {words[0]:<58}{value:>13.3f}   {words[1]}".rstrip()
+
+    # A heading has no number.
+    def heading(text: str, note: str) -> str:
+        """Return the line above a list."""
+        # The note holds facts that need no translation.
+        return f"{PORTUGUESE[text] if language == 'pt-BR' else text} ({note}):"
 
     # The highest station shows the largest corrections.
     top = int(result["altitude_m"].to_numpy().argmax())
     # One row of the result.
-    row = result.iloc[top]
-    # The station and its height open the list.
-    place = f"{row['station']}, {row['altitude_m']:g} m"
-    # Lines of the answer.
-    lines = [
-        say(f"Corrections at station {place} high, in mGal:", f"Correções na estação {place} de altitude, em mGal:")
-    ]
+    station = result.iloc[top]
+    # The first list, with the place it speaks about.
+    lines = [heading("Corrections at the highest station", f"{station['station']}, {station['altitude_m']:g} m, mGal")]
     # One line per correction, in the order of the method.
-    lines += [f"  {say(*name):<20}{row[column]:>13.3f}   {say(*why)}" for column, name, why in CHAIN]
-    # The two anomalies close the list, in the order in which they are found.
-    for column, name in (
-        ("free_air_anomaly", ("Free-air anomaly", "Anomalia ar-livre")),
-        ("bouguer_anomaly", ("Bouguer anomaly", "Anomalia Bouguer")),
-    ):
-        # The same width as above keeps the decimal points in one column.
-        lines.append(f"  {say(*name):<20}{row[column]:>13.3f}")
+    lines += [row(name, station[column], why) for column, name, why in CHAIN]
+    # The first anomaly closes the height and latitude part.
+    lines.append(row("Free-air anomaly", station["free_air_anomaly"]))
+    # The second anomaly is the answer.
+    lines.append(row("Bouguer anomaly", station["bouguer_anomaly"]))
     # The survey itself tells how good its readings are, when places are visited twice.
     scatter, pairs = reading_sigma(result)
-    # Without repeats the default is used, and the text says so.
+    # Without a second visit the default is used, and the text says so.
     sigma = Sigma(reading_mgal=scatter) if pairs else Sigma()
-    # Measured or assumed is the first question of a careful reader.
-    source = say(f"measured at {pairs} places visited twice", f"medida em {pairs} locais visitados duas vezes")
-    # An assumption must not look like a measurement.
-    source = (
-        source
-        if pairs
-        else say("assumed, because no place is visited twice", "suposta, porque nenhum local foi repetido")
-    )
-    # The same row of the budget, without the columns of the other anomaly.
-    budget = uncertainty_budget(data, survey, sigma).iloc[top].drop(["station", "altitude_free_air", "total_free_air"])
-    # The heading says which number follows.
-    heading = say("Uncertainty of that Bouguer anomaly, one sigma", "Incerteza dessa anomalia Bouguer, um sigma")
-    # A blank line separates the two parts.
-    lines += ["", f"{heading} ({say('one reading', 'uma leitura')}: {sigma.reading_mgal:.3f} mGal, {source}):"]
+    # Columns of the other anomaly would only confuse here.
+    shares = uncertainty_budget(data, survey, sigma).iloc[top].drop(["station", "altitude_free_air", "total_free_air"])
+    # A blank line separates the two lists.
+    lines += ["", heading("Uncertainty of that Bouguer anomaly, one sigma", "mGal")]
     # The largest source first, because it is the one to improve.
-    for column_name, share in budget.astype(float).sort_values(ascending=False).items():
+    for column_name, share in shares.astype(float).sort_values(ascending=False).items():
         # Column names become words.
-        name_shown = say(str(column_name).replace("_", " "), SOURCES[str(column_name)])
-        # The same width as in the first list.
-        lines.append(f"  {name_shown:<20}{share:>13.3f}")
-    # What one metre of height is worth, with the density of this survey.
-    slope = f"{FREE_AIR - BOUGUER * survey.density:.3f} mGal."
+        lines.append(row(str(column_name).replace("_", " "), float(share)))
+    # Measured or assumed is the first question of a careful reader.
+    origin = "measured at places visited twice" if pairs else "assumed"
+    # The input of the largest measured share.
+    lines += ["", row(f"Scatter of one reading, {origin}", sigma.reading_mgal)]
     # A height error is the most common large error.
-    advice = say(
-        "One metre of error in height moves the Bouguer anomaly by",
-        "Um metro de erro na altitude muda a anomalia Bouguer em",
-    )
-    # The one number to remember in the field.
-    lines += ["", f"{advice} {slope}"]
+    lines.append(row("Effect of one metre of error in height", FREE_AIR - BOUGUER * survey.density))
     # One text for the screen.
     return "\n".join(lines)
 
@@ -221,7 +233,7 @@ def main(arguments: list[str] | None = None) -> int:
                 # The budget reduces the same survey again.
                 warnings.simplefilter("ignore", SurveyWarning)
                 # A blank line after the table.
-                print(f"\n{_explanation(data, result, survey, options.language == 'pt-BR')}")
+                print(f"\n{_explanation(data, result, survey, options.language)}")
     # ValueError covers a refused survey and a file that is not a CSV; OSError covers a missing file.
     except (ValueError, OSError) as problem:
         # The message already says which line and why.
