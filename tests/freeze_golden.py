@@ -90,7 +90,7 @@ def invented(rng: np.random.Generator) -> pd.DataFrame:
     # The closing row is the same mark on the ground as the first one.
     for name in ("latitude", "longitude", "altitude_m"):
         # Copy the place, but not the time or the reading.
-        data.loc[size - 1, name] = data.loc[0, name]
+        data[name] = [*data[name][:-1], data[name][0]]
     # Ready for the package.
     return data
 
@@ -147,7 +147,7 @@ def main() -> None:
     normal = {name: normal_gravity(latitude, name).tolist() for name in ELLIPSOIDS}
     # Join the three parts.
     golden = {
-        # Whole reductions.
+        # Whole reductions, input and output.
         "surveys": surveys,
         # Tide by itself.
         "tide": {**points, "tide": tide.tolist()},

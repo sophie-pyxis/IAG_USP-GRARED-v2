@@ -37,6 +37,8 @@ from grared.reduction import normal_gravity
 # The tide by itself.
 from grared.tide import tide_mgal
 
+# The four surveys of meter 915 give the expected warning about its table of ones.
+pytestmark = pytest.mark.filterwarnings("ignore:the table of meter 915")
 # Read once; every test below uses a part of it.
 GOLDEN = json.loads((Path(__file__).parent / "data" / "golden.json").read_text(encoding="utf-8"))
 # A dial shows hundredths of a mGal; this limit is far finer and only forgives the last bits of sin and cos.
