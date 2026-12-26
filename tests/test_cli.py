@@ -35,8 +35,10 @@ OPTIONS = ["--meter", "965", "--base-gravity", "978789.852", "--utc-offset", "-3
 # One place to start the program.
 def run(*words: str) -> subprocess.CompletedProcess[str]:
     """Run the command line and return its output and exit code."""
-    # Text mode, because the test reads words.
-    return subprocess.run([sys.executable, "-m", "grared", *words], capture_output=True, text=True, check=False)
+    # -X utf8 gives the same letters on every system, also on Windows.
+    command = [sys.executable, "-X", "utf8", "-m", "grared", *words]
+    # Text and not bytes, because the test reads words.
+    return subprocess.run(command, capture_output=True, encoding="utf-8", check=False)
 
 
 # The normal use, with the result in a file.
@@ -59,6 +61,29 @@ def test_the_table_is_printed() -> None:
     done = run(str(EXAMPLE), *OPTIONS)
     # One line of names and nine readings.
     assert len(done.stdout.splitlines()) == 10, done.stderr
+
+
+# The explanation is for people, so it speaks two languages.
+@pytest.mark.parametrize(
+    # Code of the language and a sentence that only this language has.
+    ("language", "words"),
+    # The same three facts: a correction, the source of the scatter, the slope of height.
+    [
+        # British English is the default of the repository.
+        ("en-GB", ["Earth tide", "measured at 3 places visited twice", "One metre of error in height"]),
+        # Brazilian Portuguese is the second language.
+        ("pt-BR", ["Maré terrestre", "medida em 3 locais visitados duas vezes", "Um metro de erro na altitude"]),
+    ],
+)
+# One test per language.
+def test_the_explanation_speaks_both_languages(language: str, words: list[str]) -> None:
+    """--explain shows sizes, uncertainty and the rule of the field."""
+    # The command of the README with one more option.
+    done = run(str(EXAMPLE), *OPTIONS, "--explain", "--language", language)
+    # The summit has the same number in both languages.
+    assert "-135.422" in done.stdout, done.stderr
+    # Every sentence is there.
+    assert all(sentence in done.stdout for sentence in words)
 
 
 # A person in the field needs a sentence and not forty lines of Python.

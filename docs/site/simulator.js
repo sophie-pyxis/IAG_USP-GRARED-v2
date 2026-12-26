@@ -149,40 +149,46 @@
     return;
   }
 
+  // The page exists in two languages, and this script serves both.
+  const language = document.documentElement.lang;
+  // Both sentences stand side by side, so that nobody changes only one.
+  const say = (english, portuguese) => (language === "pt-BR" ? portuguese : english);
+  // Decimal commas in Portuguese, decimal points in English.
+  const nice = (value, digits) => value.toLocaleString(language, { minimumFractionDigits: digits, maximumFractionDigits: digits });
   // Short name for the many look-ups below.
   const find = (id) => document.getElementById(id);
   // The sliders and how each value is written.
   const sliders = {
     // North and south in words, because signs are easy to miss.
-    lat: (v) => `${Math.abs(v)}° ${v < 0 ? "south" : v > 0 ? "north" : "(equator)"}`,
+    lat: (v) => `${nice(Math.abs(v), 1)}° ${v < 0 ? say("south", "sul") : v > 0 ? say("north", "norte") : say("(equator)", "(equador)")}`,
     // Metres above sea level.
-    alt: (v) => `${v.toLocaleString("en-GB")} m`,
+    alt: (v) => `${nice(v, 0)} m`,
     // Decimal hours become a clock.
     hour: (v) => `${String(Math.floor(v)).padStart(2, "0")}:${String(Math.round((v % 1) * 60)).padStart(2, "0")}`,
     // The sign is always shown.
-    drift: (v) => `${v > 0 ? "+" : ""}${v.toFixed(3)} mGal per hour`,
+    drift: (v) => `${v > 0 ? "+" : ""}${nice(v, 3)} ${say("mGal per hour", "mGal por hora")}`,
     // Zero is the right value.
-    error: (v) => (v === 0 ? "none" : `${v > 0 ? "+" : ""}${v} m`),
+    error: (v) => (v === 0 ? say("none", "nenhum") : `${v > 0 ? "+" : ""}${nice(v, 1)} m`),
     // Two decimals, as geologists write it.
-    density: (v) => `${v.toFixed(2)} g/cm³`,
+    density: (v) => `${nice(v, 2)} g/cm³`,
   };
   // Name in the list, name in the result and colour of each bar.
   const rows = [
     // The smallest one of most surveys.
-    ["Tripod", "tripod", "#38bdf8"],
+    [say("Tripod", "Tripé"), "tripod", "#38bdf8"],
     // The one with the Moon.
-    ["Tide", "tide", "#facc15"],
+    [say("Tide", "Maré"), "tide", "#facc15"],
     // The one of the instrument.
-    ["Drift", "drift", "#f87171"],
+    [say("Drift", "Deriva"), "drift", "#f87171"],
     // Smooth Earth, against the base.
-    ["Latitude", "latitude", "#c084fc"],
+    [say("Latitude", "Latitude"), "latitude", "#c084fc"],
     // The largest one on a mountain.
-    ["Free air", "freeAir", "#6ee7b7"],
+    [say("Free air", "Ar livre"), "freeAir", "#6ee7b7"],
     // The one with a choice in it.
-    ["Rock slab", "slab", "#fb923c"],
+    [say("Rock slab", "Placa de rocha"), "slab", "#fb923c"],
   ];
   // Minus sign and fixed decimals, so that numbers do not jump.
-  const write = (value, digits = 3) => `${value < -0.5 * 10 ** -digits ? "−" : "+"}${Math.abs(value).toFixed(digits)}`;
+  const write = (value, digits = 3) => `${value < -0.5 * 10 ** -digits ? "−" : "+"}${nice(Math.abs(value), digits)}`;
 
   // The list is built once; later only widths and numbers change.
   find("sizes").innerHTML = rows
@@ -204,7 +210,11 @@
     // Below the horizon the Moon is pale, but it still pulls.
     const glow = height > 0 ? 1 : 0.35;
     // The words say what the picture shows.
-    const words = `Moon ${Math.abs(height).toFixed(0)}° ${height > 0 ? "above" : "below"} the horizon`;
+    const words = height > 0
+      // Above the horizon people can see it.
+      ? say(`Moon ${nice(height, 0)}° above the horizon`, `Lua ${nice(height, 0)}° acima do horizonte`)
+      // Below the horizon they forget it.
+      : say(`Moon ${nice(-height, 0)}° below the horizon`, `Lua ${nice(-height, 0)}° abaixo do horizonte`);
     // The drawing in layers, from back to front.
     find("sky").innerHTML = [
       // Three beds of rock under everything.
@@ -221,7 +231,7 @@
       `<text x="12" y="22" fill="#f2f4f3" font-size="14">${words}</text>`,
     ].join("");
     // Screen readers get the same sentence.
-    find("sky").setAttribute("aria-label", `The station at ${input.alt} metres. ${words}.`);
+    find("sky").setAttribute("aria-label", `${say("Station at", "Estação a")} ${nice(input.alt, 0)} m. ${words}.`);
   };
 
   // The sentence that teaches: what is wrong, and whether the loop shows it.
@@ -233,21 +243,34 @@
     // Which mistakes are switched on.
     const reasons = [];
     // The clock moves the Moon.
-    if (input.clock === "sign") reasons.push("the clock has lost its minus sign");
+    if (input.clock === "sign") reasons.push(say("the clock has lost its minus sign", "o relógio perdeu o sinal de menos"));
     // Without tide the wave stays in the data.
-    if (input.clock === "none") reasons.push("the tide was not corrected");
+    if (input.clock === "none") reasons.push(say("the tide was not corrected", "a maré não foi corrigida"));
     // Height acts through the gradient.
-    if (input.error !== 0) reasons.push(`the height is ${Math.abs(input.error)} m too ${input.error > 0 ? "high" : "low"}`);
+    const metres = nice(Math.abs(input.error), 1);
+    // Too high first.
+    if (input.error > 0) reasons.push(say(`the height is ${metres} m too high`, `a altitude está ${metres} m acima do certo`));
+    // Too low is the same slope with the other sign.
+    if (input.error < 0) reasons.push(say(`the height is ${metres} m too low`, `a altitude está ${metres} m abaixo do certo`));
     // Density acts through the slab.
-    if (input.density !== ROCK) reasons.push("the assumed density is not the density of the rock");
+    if (input.density !== ROCK) reasons.push(say("the assumed density is not the density of the rock", "a densidade adotada não é a da rocha"));
     // Red frame only when the answer is wrong.
     find("verdict").dataset.wrong = String(wrong);
     // A mistake can hide by chance, and the text must not call that right.
-    const lucky = reasons.length ? `By chance the answer is right to 0.001 mGal, although ${reasons.join(" and ")}.` : "Right: the hidden −100 mGal is found, wherever you put the station.";
+    const why = reasons.join(say(" and ", " e "));
+    // No mistake: the reduction must always find the hidden value.
+    const good = say("Right: the hidden −100 mGal is found, wherever you put the station.", "Certo: os −100 mGal escondidos são encontrados, onde quer que esteja a estação.");
+    // A mistake with no effect at this hour or height.
+    const chance = say(`By chance the answer is right to 0.001 mGal, although ${why}.`, `Por acaso a resposta está certa até 0,001 mGal, embora ${why}.`);
     // The base always agrees with itself, and that is the trap.
-    const fault = `Wrong by ${write(gap)} mGal, because ${reasons.join(" and ")}. The base still closes at 0.000: the loop cannot see this mistake.`;
-    // One of the two sentences.
-    find("verdict").textContent = wrong ? fault : lucky;
+    const fault = say(
+      // The size, the cause and the silence of the loop.
+      `Wrong by ${write(gap)} mGal, because ${why}. The base still closes at 0.000: the loop cannot see this mistake.`,
+      // The same three facts.
+      `Erro de ${write(gap)} mGal, porque ${why}. A base ainda fecha em 0,000: o circuito não enxerga esse erro.`,
+    );
+    // One of the three sentences.
+    find("verdict").textContent = wrong ? fault : reasons.length ? chance : good;
   };
 
   // Read the controls, solve, and write everything.
@@ -277,7 +300,7 @@
     // The answer, with its unit.
     find("o-answer").textContent = `${write(result.anomaly)} mGal`;
     // Always zero, which is the point.
-    find("o-close").textContent = `${Math.abs(result.closing).toFixed(3)} mGal`;
+    find("o-close").textContent = `${nice(Math.abs(result.closing), 3)} mGal`;
     // The picture follows.
     drawSky(input, result);
     // The sentence comes last.

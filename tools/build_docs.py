@@ -2,10 +2,10 @@
 
 What it does: places boxes, arrows, bars and lines, and fills them with measured numbers.
 Who calls it: `tasks.py docs`; tests/test_documents.py calls it to see that no file is stale.
-What it returns: nothing on the command line; figures() and site() return the text of the files.
+What it returns: `build` returns a dictionary from path to text; `main` writes it for both languages.
 
-    docs/results.json -> figures() -> docs/img/*.svg --+
-                      -> site() -----------------------+-> page.render() -> docs/index.html
+    docs/results.json -> figures() + site() --+--> en-GB: docs/index.html,    docs/img/
+                                              +--> pt-BR: docs/pt/index.html, docs/img/pt/
 """
 
 # Lets annotations use modern syntax on every supported version.
@@ -20,11 +20,17 @@ import math
 # Stars need places that look random and never change.
 import random
 
+# sys gives the exit code when a translation is missing.
+import sys
+
 # Paths work the same on all systems.
 from pathlib import Path
 
 # The results mix numbers, texts and lists.
 from typing import Any
+
+# The language of figures and page.
+import words
 
 # The engine that draws and refuses bad layouts.
 from figures import BACKGROUND, INK_SOFT, KINDS, LINE, Figure, sequence
@@ -1051,8 +1057,8 @@ LIMITS = [
     # The budget.
     "The default uncertainties are assumptions. Replace them with your own.",
 ]
-# Source files in reading order.
-CODE = ["reduction", "corrections", "tide", "calibration", "survey", "uncertainty", "synthetic", "cli"]
+# Source files in reading order; checks and command line are read on GitHub, because they hold no physics.
+CODE = ["reduction", "corrections", "tide", "calibration", "uncertainty"]
 
 
 # The text of the page, with numbers from the results.
@@ -1145,22 +1151,51 @@ def site(data: dict[str, Any]) -> str:
     return render(page)
 
 
+# Files and texts in one dictionary, so that a test can compare them with the disk.
+def build(data: dict[str, Any]) -> dict[Path, str]:
+    """Return the text of every figure and of the page in the current language."""
+    # Drawing also checks the layout, in both languages.
+    files = {words.figures_folder() / f"{name}.svg": drawing for name, drawing in figures(data).items()}
+    # The page reads the figures from the disk.
+    for path, drawing in files.items():
+        # The folder of the second language may be new.
+        path.parent.mkdir(parents=True, exist_ok=True)
+        # A file that is right already is left alone, so that a test on fresh files writes nothing.
+        if not path.is_file() or path.read_text(encoding="utf-8") != drawing:
+            # The same line ends on every system.
+            path.write_text(drawing, encoding="utf-8", newline="\n")
+    # The page comes last.
+    return files | {words.page_file(): site(data)}
+
+
 # The command line version, used by the docs task.
-def main() -> None:
-    """Write all figures and the page."""
+def main() -> int:
+    """Write figures and page in both languages, and list what has no translation."""
     # Numbers first.
     data = results()
-    # Figures before the page, because the page reads them from disk.
-    for name, drawing in figures(data).items():
-        # One file per figure, with the same line ends on every system.
-        (ROOT / "docs" / "img" / f"{name}.svg").write_text(drawing, encoding="utf-8", newline="\n")
-    # The page last.
-    (ROOT / "docs" / "index.html").write_text(site(data), encoding="utf-8", newline="\n")
+    # English is the default, Portuguese the second language.
+    for code in words.LANGUAGES:
+        # Everything inside the block uses this language.
+        with words.language(code):
+            # Figures and page of this language.
+            for path, text in build(data).items():
+                # The folder of the second page may be new.
+                path.parent.mkdir(parents=True, exist_ok=True)
+                # The same line ends on every system.
+                path.write_text(text, encoding="utf-8", newline="\n")
+    # Texts without a translation are printed as a dictionary, ready to be filled.
+    if words.missing:
+        # The order is the order of the page.
+        print(json.dumps(dict.fromkeys(words.missing, ""), indent=2, ensure_ascii=False))
+        # A half-translated page is a fault.
+        return 1
     # A word for the person who waits.
-    print("Written: docs/img/*.svg and docs/index.html")
+    print("Written: docs/index.html, docs/pt/index.html and their figures")
+    # Both languages are complete.
+    return 0
 
 
 # Runs only as a script, never on import.
 if __name__ == "__main__":
-    # Writes the files.
-    main()
+    # The exit code reaches the CI.
+    sys.exit(main())

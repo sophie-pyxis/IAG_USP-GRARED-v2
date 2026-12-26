@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" width="760" role="img" aria-labelledby="budget-t budget-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="budget-t">Density adds 10.3 mGal of doubt at the summit; all measurements together add 0.16</title>
+<desc id="budget-d">Shares in mGal: Readings, three moments 0.102, Height, 0.5 m 0.098, Calibration, 1 in 10,000 0.063, Gravity at the base 0.030, Latitude, 11 m 0.006, Tide model 0.006, Tripod, 2 mm 0.001.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="392" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Density adds 10.3 mGal of doubt at the summit; all measurements together add</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">0.16</text>
+<g transform="translate(0 78)">
+<text x="20" y="20" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Readings, three moments</text>
+<rect class="breathe" x="230" y="4" width="420" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="658" y="20" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,102</text>
+<text x="20" y="54" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Height, 0.5 m</text>
+<rect class="breathe" x="230" y="38" width="406.358" height="22" rx="5" fill="#6ee7b7" fill-opacity="0.85"/>
+<text x="644.358" y="54" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,098</text>
+<text x="20" y="88" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Calibration, 1 in 10,000</text>
+<rect class="breathe" x="230" y="72" width="259.193" height="22" rx="5" fill="#c084fc" fill-opacity="0.85"/>
+<text x="497.193" y="88" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,063</text>
+<text x="20" y="122" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Gravity at the base</text>
+<rect class="breathe" x="230" y="106" width="124.016" height="22" rx="5" fill="#38bdf8" fill-opacity="0.85"/>
+<text x="362.016" y="122" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,030</text>
+<text x="20" y="156" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Latitude, 11 m</text>
+<rect class="breathe" x="230" y="140" width="26.4567" height="22" rx="5" fill="#a1a1aa" fill-opacity="0.85"/>
+<text x="264.457" y="156" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,006</text>
+<text x="20" y="190" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Tide model</text>
+<rect class="breathe" x="230" y="174" width="25.2165" height="22" rx="5" fill="#facc15" fill-opacity="0.85"/>
+<text x="263.217" y="190" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,006</text>
+<text x="20" y="224" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Tripod, 2 mm</text>
+<rect class="breathe" x="230" y="208" width="3.30709" height="22" rx="5" fill="#fb923c" fill-opacity="0.85"/>
+<text x="241.307" y="224" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,001</text>
+</g>
+<line x1="20" y1="338" x2="740" y2="338" stroke="#2a3036"/>
+<text x="20" y="358" font-size="13" fill="#b9c3ca">Chart of the error budget. One bar per measured input: its share of one sigma of the Bouguer anomaly, in mGal.</text>
+<text x="20" y="376" font-size="13" fill="#b9c3ca">Density, ±0.1 g/cm³, is off this scale.</text>
+</svg>

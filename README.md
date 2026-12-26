@@ -26,7 +26,7 @@ You need Python 3.12 or newer. The first run creates a private environment in `.
 
 | Command | What it does |
 |---|---|
-| `python3 tasks.py up` | Reduces the example survey and explains each correction and its uncertainty |
+| `python3 tasks.py up` | Reduces the example survey and explains each correction and its uncertainty. Add `--language pt-BR` for Portuguese |
 | `python3 tasks.py test` | Runs all tests |
 | `python3 tasks.py demo` | Measures the numbers below again and writes `docs/results.json` |
 | `python3 tasks.py docs` | Draws the figures and builds the page in both languages |

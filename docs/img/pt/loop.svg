@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 564" width="760" role="img" aria-labelledby="loop-t loop-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="loop-t">The second visit to the base is what reveals 0.155 mGal of drift</title>
+<desc id="loop-d">The crew reads the base, visits the stations, returns to the base after 9.9 hours, and gives all readings to GRARED, which shares the closing error along the day.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="564" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The second visit to the base is what reveals 0.155 mGal of drift</text>
+<g transform="translate(0 54)">
+<line x1="95" y1="46" x2="95" y2="452" stroke="#f472b6" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="285" y1="46" x2="285" y2="452" stroke="#38bdf8" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="475" y1="46" x2="475" y2="452" stroke="#fb923c" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="665" y1="46" x2="665" y2="452" stroke="#6ee7b7" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<path d="M95 98L285 98" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 98) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.00s" repeatCount="indefinite" path="M95 98L285 98"/></circle>
+<path d="M285 144L95 144" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 144) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.40s" repeatCount="indefinite" path="M285 144L95 144"/></circle>
+<path d="M95 190L475 190" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(475 190) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="5.43s" begin="-0.80s" repeatCount="indefinite" path="M95 190L475 190"/></circle>
+<path d="M475 236L95 236" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 236) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="5.43s" begin="-1.20s" repeatCount="indefinite" path="M475 236L95 236"/></circle>
+<path d="M95 282L285 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 282) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-1.60s" repeatCount="indefinite" path="M95 282L285 282"/></circle>
+<path d="M285 328L95 328" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 328) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-2.00s" repeatCount="indefinite" path="M285 328L95 328"/></circle>
+<path d="M95 374L665 374" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(665 374) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="8.14s" begin="-2.40s" repeatCount="indefinite" path="M95 374L665 374"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
+<rect x="16" y="10" width="4" height="26" rx="2" fill="#f472b6"/>
+</g>
+<text x="30" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Crew and meter</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="206" y="10" width="4" height="26" rx="2" fill="#38bdf8"/>
+</g>
+<text x="220" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Base</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="396" y="10" width="4" height="26" rx="2" fill="#fb923c"/>
+</g>
+<text x="410" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Stations</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="586" y="10" width="4" height="26" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="600" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">GRARED</text>
+<rect class="breathe" x="599.49" y="400" width="131.02" height="28" rx="8" fill="#14181b" stroke="#6ee7b7"/>
+<text x="665" y="418.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">share drift by time</text>
+<rect x="135.185" y="73" width="109.63" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">09:30, first visit</text>
+<rect x="146.04" y="119" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">dial 2381.74</text>
+<rect x="198.92" y="165" width="172.16" height="20" rx="6" fill="#0b0d0e"/>
+<text x="285" y="179.5" font-size="13" fill="#f2f4f3" text-anchor="middle">seven readings on the hill</text>
+<rect x="207.045" y="211" width="155.91" height="20" rx="6" fill="#0b0d0e"/>
+<text x="285" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">three places read twice</text>
+<rect x="124.98" y="257" width="130.04" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">19:23, second visit</text>
+<rect x="146.04" y="303" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="317.5" font-size="13" fill="#f2f4f3" text-anchor="middle">dial 2381.77</text>
+<rect x="340.2" y="349" width="79.6" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="363.5" font-size="13" fill="#f2f4f3" text-anchor="middle">survey.csv</text>
+</g>
+<line x1="20" y1="528" x2="740" y2="528" stroke="#2a3036"/>
+<text x="20" y="548" font-size="13" fill="#b9c3ca">Sequence. Time runs downwards. Solid arrows are visits, dashed arrows are readings that come back.</text>
+</svg>

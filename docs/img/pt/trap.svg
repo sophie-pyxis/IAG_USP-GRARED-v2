@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 552" width="760" role="img" aria-labelledby="trap-t trap-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="trap-t">The loop closes at 0.000 mGal even when the clock is wrong</title>
+<desc id="trap-d">With UTC minus 3 the base closes at zero and the map is right. With UTC plus 3 the base also closes at zero, but the anomalies are wrong by up to 0.147 mGal.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="552" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The loop closes at 0.000 mGal even when the clock is wrong</text>
+<g transform="translate(0 54)">
+<path d="M195 64L195 112" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 112) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M195 64L195 112"/></circle>
+<path d="M195 176L195 224" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 224) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M195 176L195 224"/></circle>
+<path d="M195 298L195 346" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 346) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M195 298L195 346"/></circle>
+<path d="M565 64L565 112" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(565 112) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M565 64L565 112"/></circle>
+<path d="M565 176L565 224" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(565 224) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M565 176L565 224"/></circle>
+<path d="M565 298L565 346" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(565 346) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.00s" repeatCount="indefinite" path="M565 298L565 346"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="30" y="0" width="330" height="64" rx="12" fill="#14181b"/>
+<rect x="30" y="0" width="330" height="64" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="10" width="4" height="44" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Clock: UTC−3</text>
+<text x="50" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">typed by hand</text>
+<path transform="translate(329 10) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="30" y="112" width="330" height="64" rx="12" fill="#14181b"/>
+<rect x="30" y="112" width="330" height="64" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="36" y="122" width="4" height="44" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="50" y="140" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Tide for that hour</text>
+<text x="50" y="159" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Longman formulas</text>
+<path transform="translate(329 122) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="30" y="224" width="330" height="74" rx="12" fill="#14181b"/>
+<rect x="30" y="224" width="330" height="74" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="36" y="234" width="4" height="54" rx="2" fill="#38bdf8"/>
+</g>
+<text x="50" y="257" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Drift line through the base</text>
+<text x="50" y="276" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">base closes at 0.000 mGal</text>
+<path transform="translate(329 234) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="30" y="346" width="330" height="74" rx="12" fill="#14181b"/>
+<rect x="30" y="346" width="330" height="74" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="356" width="4" height="54" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="379" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Map is right</text>
+<text x="50" y="398" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">no error from the clock</text>
+<path transform="translate(329 356) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="400" y="0" width="330" height="64" rx="12" fill="#14181b"/>
+<rect x="400" y="0" width="330" height="64" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="406" y="10" width="4" height="44" rx="2" fill="#f87171"/>
+</g>
+<text x="420" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Clock: UTC+3</text>
+<text x="420" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">typed by hand</text>
+<path transform="translate(699 10) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="400" y="112" width="330" height="64" rx="12" fill="#14181b"/>
+<rect x="400" y="112" width="330" height="64" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="406" y="122" width="4" height="44" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="420" y="140" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Tide for that hour</text>
+<text x="420" y="159" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Longman formulas</text>
+<path transform="translate(699 122) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="400" y="224" width="330" height="74" rx="12" fill="#14181b"/>
+<rect x="400" y="224" width="330" height="74" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
+<rect x="406" y="234" width="4" height="54" rx="2" fill="#38bdf8"/>
+</g>
+<text x="420" y="257" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Drift line through the base</text>
+<text x="420" y="276" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">base closes at 0.000 mGal</text>
+<path transform="translate(699 234) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.6s">
+<rect x="400" y="346" width="330" height="74" rx="12" fill="#14181b"/>
+<rect x="400" y="346" width="330" height="74" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="406" y="356" width="4" height="54" rx="2" fill="#f87171"/>
+</g>
+<text x="420" y="379" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Map is wrong</text>
+<text x="420" y="398" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">largest error 0.147 mGal</text>
+<path transform="translate(699 356) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="202" y="78" width="98.97" height="20" rx="6" fill="#0b0d0e"/>
+<text x="251.485" y="92.5" font-size="13" fill="#f2f4f3" text-anchor="middle">universal time</text>
+<rect x="202" y="190" width="148.11" height="20" rx="6" fill="#0b0d0e"/>
+<text x="276.055" y="204.5" font-size="13" fill="#f2f4f3" text-anchor="middle">added to each reading</text>
+<rect x="202" y="312" width="97.67" height="20" rx="6" fill="#0b0d0e"/>
+<text x="250.835" y="326.5" font-size="13" fill="#f2f4f3" text-anchor="middle">check passed</text>
+<rect x="572" y="78" width="98.97" height="20" rx="6" fill="#0b0d0e"/>
+<text x="621.485" y="92.5" font-size="13" fill="#f2f4f3" text-anchor="middle">universal time</text>
+<rect x="572" y="190" width="148.11" height="20" rx="6" fill="#0b0d0e"/>
+<text x="646.055" y="204.5" font-size="13" fill="#f2f4f3" text-anchor="middle">added to each reading</text>
+<rect x="572" y="312" width="97.67" height="20" rx="6" fill="#0b0d0e"/>
+<text x="620.835" y="326.5" font-size="13" fill="#f2f4f3" text-anchor="middle">check passed</text>
+</g>
+<line x1="20" y1="498" x2="740" y2="498" stroke="#2a3036"/>
+<text x="20" y="518" font-size="13" fill="#b9c3ca">Before and after. Same readings, two clocks. Compare the third row, which people check, with the last row, which</text>
+<text x="20" y="536" font-size="13" fill="#b9c3ca">nobody sees.</text>
+</svg>
