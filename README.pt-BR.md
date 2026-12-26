@@ -8,6 +8,8 @@ Redução de levantamentos gravimétricos relativos, da leitura do gravímetro �
 
 > **Projeto de pesquisa.** Começou como projeto de pesquisa de graduação (PIBIC e PUB) no Laboratório de Métodos Potenciais, IAG-USP, e foi reconstruído em 2026 como um pacote testado. Tenho 12+ anos em dados, incluindo pesquisa, e já liderei e contratei times de dados.
 
+> **Por que este repositório foi refeito.** Ele substitui o meu projeto de pesquisa original. Em 2026, refiz a arquitetura, o código, os testes e a documentação com os padrões que aprendi na prática e que hoje ensino em mentorias. O resultado é um case para estudar, apresentar e discutir.
+
 **Página interativa: [English](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/) | [Português](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/pt/)**. Ela tem todas as figuras, um simulador e o código principal explicado linha por linha. Também abre a partir de `docs/pt/index.html`, sem internet.
 
 ## O problema em um minuto

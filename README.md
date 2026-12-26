@@ -8,6 +8,8 @@ Reduction of relative gravity surveys, from meter readings to Bouguer anomalies.
 
 > **Research project.** Started as an undergraduate research project (PIBIC and PUB) at the Laboratório de Métodos Potenciais, IAG-USP, and rebuilt in 2026 as a tested package. I have 12+ years in data, including research, and have led and hired data teams.
 
+> **Why this repository was rebuilt.** It replaces my original research project. In 2026 I rebuilt the architecture, code, tests and documentation with the standards I learned in practice and now teach as a mentor. The result is a case to study, present and discuss.
+
 **Interactive page: [English](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/) | [Português](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/pt/)**. It has every figure, a simulator and the core code explained line by line. It also opens from `docs/index.html`, with no internet.
 
 ## The problem in one minute
