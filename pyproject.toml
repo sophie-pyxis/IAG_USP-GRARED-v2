@@ -1,35 +1,87 @@
+# What is needed to build the package; the lock file holds the exact versions.
 [build-system]
+# The first version that knows the short licence field used below.
 requires = ["setuptools>=77"]
+# setuptools is enough, because there is nothing to compile.
 build-backend = "setuptools.build_meta"
 
+# What the package is, for pip and for people.
 [project]
+# The name to install and to import.
 name = "grared"
-version = "2.0.0"
+# A new minor version: same numbers, stricter input and an error budget.
+version = "2.1.0"
+# One sentence for the package index.
 description = "Reduction of relative gravity surveys, from meter readings to Bouguer anomalies."
+# The long description is the page that people read first.
 readme = "README.md"
-requires-python = ">=3.11"
+# The code uses the `type` statement of Python 3.12.
+requires-python = ">=3.12"
+# Free to use, change and share.
 license = "MIT"
+# Both notices travel with every copy, as their terms ask.
+license-files = ["LICENSE", "THIRD_PARTY_LICENSES.txt"]
+# The laboratory is credited in the README.
 authors = [{ name = "Sophie Pyxis" }]
-dependencies = ["numpy>=2", "pandas>=2.2"]
+# Arrays for the formulas and tables for the survey; nothing else is needed.
+dependencies = ["numpy>=2.3", "pandas>=3"]
 
+# Tools for people who change the code.
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.8"]
+# Tests, invented inputs, style and types.
+dev = ["hypothesis>=6.140", "mypy>=1.18", "pandas-stubs>=2.3", "pytest>=8.4", "ruff>=0.14", "setuptools>=80", "wheel>=0.45"]
 
+# Commands that pip creates.
 [project.scripts]
+# Typing `grared` runs the function main in cli.py.
 grared = "grared.cli:main"
 
+# Where the package lives.
 [tool.setuptools.packages.find]
+# A src folder keeps tests from importing the code by accident.
 where = ["src"]
 
+# Files that are not Python but belong to the package.
 [tool.setuptools.package-data]
-grared = ["data/*.csv"]
+# Without this line an installed copy would have no calibration tables, and py.typed announces the type hints.
+grared = ["data/*.csv", "py.typed"]
 
+# How the tests run.
 [tool.pytest.ini_options]
+# Only this folder holds tests.
 testpaths = ["tests"]
+# The figure tools and the study are scripts outside the package.
+pythonpath = ["tools"]
 
+# Style rules of the whole repository.
 [tool.ruff]
-line-length = 100
-src = ["src", "tests"]
+# Long enough for a formula with its reason, short enough for two windows.
+line-length = 120
 
+# Which mistakes ruff looks for.
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM"]
+# Errors, unused names, import order, old syntax, likely bugs and needless complexity.
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
+
+# Exceptions, each with its reason.
+[tool.ruff.lint.per-file-ignores]
+# One HTML element per line is easier to check than an element cut in three.
+"tools/page.py" = ["E501"]
+# The task runner checks the version itself, because it runs before anything is installed.
+"tasks.py" = ["UP036"]
+
+# Type checks for every file.
+[tool.mypy]
+# Every function must say what it takes and returns.
+strict = true
+# The package, the tools, the tests and the task runner.
+files = ["src", "tools", "tests", "tasks.py"]
+# A list works on Windows too, where a colon belongs to the drive letter.
+mypy_path = ["src", "tools"]
+
+# Two libraries are used only as references and are not installed.
+[[tool.mypy.overrides]]
+# The independent ephemeris that made the reference values of the tide.
+module = ["astropy.*"]
+# The script that uses it is run by hand, see its first lines.
+ignore_missing_imports = true
