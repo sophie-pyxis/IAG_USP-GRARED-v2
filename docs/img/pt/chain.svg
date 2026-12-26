@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 762" width="760" role="img" aria-labelledby="chain-t chain-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="chain-t">Six corrections turn a dial reading into a Bouguer anomaly of −135.4 mGal</title>
-<desc id="chain-d">Dial reading, calibration table, then tripod, tide and drift give observed gravity. Normal gravity and free air give the free-air anomaly. The rock slab gives the Bouguer anomaly.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 786" width="760" role="img" aria-labelledby="chain-t chain-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="chain-t">Seis correções transformam a leitura do gravímetro em uma anomalia Bouguer de −135,4 mGal</title>
+<desc id="chain-d">Leitura, tabela de calibração e depois tripé, maré e deriva dão a gravidade observada. Gravidade normal e ar livre dão a anomalia ar-livre. A placa de rocha dá a anomalia Bouguer.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -9,9 +9,10 @@
 .still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
-<rect width="760" height="762" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Six corrections turn a dial reading into a Bouguer anomaly of −135.4 mGal</text>
-<g transform="translate(0 54)">
+<rect width="760" height="786" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Seis correções transformam a leitura do gravímetro em uma anomalia Bouguer</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">de −135,4 mGal</text>
+<g transform="translate(0 78)">
 <path d="M190 66L190 114" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
 <path d="M0 0L-10 -5L-10 5z" transform="translate(190 114) rotate(90)" fill="#a9bdd3"/>
 <circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M190 66L190 114"/></circle>
@@ -35,70 +36,69 @@
 <rect x="40" y="0" width="300" height="66" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
 <rect x="46" y="10" width="4" height="46" rx="2" fill="#fb923c"/>
 </g>
-<text x="60" y="29" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Dial of the meter</text>
-<text x="60" y="48" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">three readings, counter units</text>
+<text x="60" y="29" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Leitura do gravímetro</text>
+<text x="60" y="48" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">três leituras, em unidades do contador</text>
 <path transform="translate(309 10) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:0.9s">
 <rect x="40" y="114" width="300" height="66" rx="12" fill="#14181b"/>
 <rect x="40" y="114" width="300" height="66" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
 <rect x="46" y="124" width="4" height="46" rx="2" fill="#6ee7b7"/>
 </g>
-<text x="60" y="143" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Calibration table</text>
-<text x="60" y="162" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">counter units become mGal</text>
+<text x="60" y="143" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Tabela de calibração</text>
+<text x="60" y="162" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">o contador vira mGal</text>
 <path transform="translate(309 124) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.35s">
 <rect x="40" y="228" width="300" height="84" rx="12" fill="#14181b"/>
 <rect x="40" y="228" width="300" height="84" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
 <rect x="46" y="238" width="4" height="64" rx="2" fill="#6ee7b7"/>
 </g>
-<text x="60" y="257.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Tripod, tide and drift</text>
-<text x="60" y="276.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">effects of the instrument, the Moon and the</text>
-<text x="60" y="293.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">day</text>
+<text x="60" y="266" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Tripé, maré e deriva</text>
+<text x="60" y="285" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">efeitos do aparelho, da Lua e do dia</text>
 <path transform="translate(309 238) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 3" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.8s">
 <rect x="40" y="360" width="300" height="66" rx="12" fill="#14181b"/>
 <rect x="40" y="360" width="300" height="66" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
 <rect x="46" y="370" width="4" height="46" rx="2" fill="#38bdf8"/>
 </g>
-<text x="60" y="389" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Observed gravity</text>
-<text x="60" y="408" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">978,162.943 mGal</text>
+<text x="60" y="389" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Gravidade observada</text>
+<text x="60" y="408" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">978.162,943 mGal</text>
 <path transform="translate(309 370) scale(.85)" d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.25s">
 <rect x="420" y="360" width="300" height="66" rx="12" fill="#14181b"/>
 <rect x="420" y="360" width="300" height="66" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
 <rect x="426" y="370" width="4" height="46" rx="2" fill="#6ee7b7"/>
 </g>
-<text x="440" y="389" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Smooth Earth and free air</text>
-<text x="440" y="408" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">latitude and height are removed</text>
+<text x="440" y="389" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Terra lisa e ar livre</text>
+<text x="440" y="408" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">saem a latitude e a altitude</text>
 <path transform="translate(689 370) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.7s">
 <rect x="420" y="474" width="300" height="66" rx="12" fill="#14181b"/>
 <rect x="420" y="474" width="300" height="66" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
 <rect x="426" y="484" width="4" height="46" rx="2" fill="#facc15"/>
 </g>
-<text x="440" y="503" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Free-air anomaly</text>
-<text x="440" y="522" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">+139.357 mGal</text>
+<text x="440" y="503" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Anomalia ar-livre</text>
+<text x="440" y="522" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">+139,357 mGal</text>
 <path transform="translate(689 484) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:3.15s">
 <rect x="40" y="566" width="300" height="66" rx="12" fill="#14181b"/>
 <rect x="40" y="566" width="300" height="66" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="2.6"/>
 <rect x="46" y="576" width="4" height="46" rx="2" fill="#facc15"/>
 </g>
-<text x="60" y="595" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Bouguer anomaly</text>
-<text x="60" y="614" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">−135.422 mGal</text>
+<text x="60" y="595" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Anomalia Bouguer</text>
+<text x="60" y="614" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">−135,422 mGal</text>
 <path transform="translate(309 576) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="197" y="80" width="99.49" height="20" rx="6" fill="#0b0d0e"/>
-<text x="246.745" y="94.5" font-size="13" fill="#f2f4f3" text-anchor="middle">1,761.40 units</text>
+<rect x="197" y="80" width="124.97" height="20" rx="6" fill="#0b0d0e"/>
+<text x="259.485" y="94.5" font-size="13" fill="#f2f4f3" text-anchor="middle">1.761,40 unidades</text>
 <rect x="197" y="194" width="108.2" height="20" rx="6" fill="#0b0d0e"/>
-<text x="251.1" y="208.5" font-size="13" fill="#f2f4f3" text-anchor="middle">1,778.172 mGal</text>
+<text x="251.1" y="208.5" font-size="13" fill="#f2f4f3" text-anchor="middle">1.778,172 mGal</text>
 <rect x="197" y="326" width="188.28" height="20" rx="6" fill="#0b0d0e"/>
-<text x="291.14" y="340.5" font-size="13" fill="#f2f4f3" text-anchor="middle">+0.003  +0.069  −0.079 mGal</text>
+<text x="291.14" y="340.5" font-size="13" fill="#f2f4f3" text-anchor="middle">+0,003  +0,069  −0,079 mGal</text>
 <rect x="438.03" y="440" width="124.97" height="20" rx="6" fill="#0b0d0e"/>
 <text x="500.515" y="454.5" font-size="13" fill="#f2f4f3" text-anchor="middle">+757,6 −978.781,2</text>
 <rect x="260.39" y="482" width="89.22" height="20" rx="6" fill="#0b0d0e"/>
-<text x="305" y="496.5" font-size="13" fill="#f2f4f3" text-anchor="middle">−274.8 mGal</text>
+<text x="305" y="496.5" font-size="13" fill="#f2f4f3" text-anchor="middle">−274,8 mGal</text>
 </g>
-<line x1="20" y1="708" x2="740" y2="708" stroke="#2a3036"/>
-<text x="20" y="728" font-size="13" fill="#b9c3ca">Data flow. From top to bottom. Each step removes one effect that is not rock. Numbers are for the summit, 2,455 m</text>
-<text x="20" y="746" font-size="13" fill="#b9c3ca">high.</text>
+<line x1="20" y1="732" x2="740" y2="732" stroke="#2a3036"/>
+<text x="20" y="752" font-size="13" fill="#b9c3ca">Fluxo de dados. De cima para baixo. Cada passo retira um efeito que não é rocha. Os números são do cume, a</text>
+<text x="20" y="770" font-size="13" fill="#b9c3ca">2.455 m de altitude.</text>
 </svg>

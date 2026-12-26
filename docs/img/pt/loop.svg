@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 564" width="760" role="img" aria-labelledby="loop-t loop-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="loop-t">The second visit to the base is what reveals 0.155 mGal of drift</title>
-<desc id="loop-d">The crew reads the base, visits the stations, returns to the base after 9.9 hours, and gives all readings to GRARED, which shares the closing error along the day.</desc>
+<title id="loop-t">A segunda visita à base é o que revela 0,155 mGal de deriva</title>
+<desc id="loop-d">A equipe lê a base, visita as estações, volta à base depois de 9,9 horas e entrega todas as leituras ao GRARED, que reparte o erro de fechamento ao longo do dia.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="564" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The second visit to the base is what reveals 0.155 mGal of drift</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">A segunda visita à base é o que revela 0,155 mGal de deriva</text>
 <g transform="translate(0 54)">
 <line x1="95" y1="46" x2="95" y2="452" stroke="#f472b6" stroke-opacity=".45" stroke-dasharray="3 5"/>
 <line x1="285" y1="46" x2="285" y2="452" stroke="#38bdf8" stroke-opacity=".45" stroke-dasharray="3 5"/>
@@ -42,7 +42,7 @@
 <rect x="10" y="0" width="170" height="46" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
 <rect x="16" y="10" width="4" height="26" rx="2" fill="#f472b6"/>
 </g>
-<text x="30" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Crew and meter</text>
+<text x="30" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Equipe</text>
 <g class="wave" style="animation-delay:0.9s">
 <rect x="200" y="0" width="170" height="46" rx="12" fill="#14181b"/>
 <rect x="200" y="0" width="170" height="46" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
@@ -54,30 +54,30 @@
 <rect x="390" y="0" width="170" height="46" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
 <rect x="396" y="10" width="4" height="26" rx="2" fill="#fb923c"/>
 </g>
-<text x="410" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Stations</text>
+<text x="410" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Estações</text>
 <g class="wave" style="animation-delay:1.8s">
 <rect x="580" y="0" width="170" height="46" rx="12" fill="#14181b"/>
 <rect x="580" y="0" width="170" height="46" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
 <rect x="586" y="10" width="4" height="26" rx="2" fill="#6ee7b7"/>
 </g>
 <text x="600" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">GRARED</text>
-<rect class="breathe" x="599.49" y="400" width="131.02" height="28" rx="8" fill="#14181b" stroke="#6ee7b7"/>
-<text x="665" y="418.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">share drift by time</text>
-<rect x="135.185" y="73" width="109.63" height="20" rx="6" fill="#0b0d0e"/>
-<text x="190" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">09:30, first visit</text>
-<rect x="146.04" y="119" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
-<text x="190" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">dial 2381.74</text>
-<rect x="198.92" y="165" width="172.16" height="20" rx="6" fill="#0b0d0e"/>
-<text x="285" y="179.5" font-size="13" fill="#f2f4f3" text-anchor="middle">seven readings on the hill</text>
-<rect x="207.045" y="211" width="155.91" height="20" rx="6" fill="#0b0d0e"/>
-<text x="285" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">three places read twice</text>
-<rect x="124.98" y="257" width="130.04" height="20" rx="6" fill="#0b0d0e"/>
-<text x="190" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">19:23, second visit</text>
-<rect x="146.04" y="303" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
-<text x="190" y="317.5" font-size="13" fill="#f2f4f3" text-anchor="middle">dial 2381.77</text>
+<rect class="breathe" x="607.095" y="400" width="115.81" height="28" rx="8" fill="#14181b" stroke="#6ee7b7"/>
+<text x="665" y="418.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">reparte a deriva</text>
+<rect x="136.095" y="73" width="107.81" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">09:30, 1ª visita</text>
+<rect x="138.175" y="119" width="103.65" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">leitura 2381,74</text>
+<rect x="212.375" y="165" width="145.25" height="20" rx="6" fill="#0b0d0e"/>
+<text x="285" y="179.5" font-size="13" fill="#f2f4f3" text-anchor="middle">sete leituras no morro</text>
+<rect x="191.51" y="211" width="186.98" height="20" rx="6" fill="#0b0d0e"/>
+<text x="285" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">três locais lidos duas vezes</text>
+<rect x="136.095" y="257" width="107.81" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">19:23, 2ª visita</text>
+<rect x="138.175" y="303" width="103.65" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="317.5" font-size="13" fill="#f2f4f3" text-anchor="middle">leitura 2381,77</text>
 <rect x="340.2" y="349" width="79.6" height="20" rx="6" fill="#0b0d0e"/>
 <text x="380" y="363.5" font-size="13" fill="#f2f4f3" text-anchor="middle">survey.csv</text>
 </g>
 <line x1="20" y1="528" x2="740" y2="528" stroke="#2a3036"/>
-<text x="20" y="548" font-size="13" fill="#b9c3ca">Sequence. Time runs downwards. Solid arrows are visits, dashed arrows are readings that come back.</text>
+<text x="20" y="548" font-size="13" fill="#b9c3ca">Sequência. O tempo corre para baixo. Setas cheias são visitas, setas tracejadas são leituras que voltam.</text>
 </svg>

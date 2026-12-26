@@ -1,3 +1,5 @@
+**English** | [Português](pt-BR/architecture.md)
+
 # Architecture: GRARED
 
 GRARED is a small library with a command line. It has no server, no database and no network. The interesting parts are the order of the physics and what the package refuses to do.

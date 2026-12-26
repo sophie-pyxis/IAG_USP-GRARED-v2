@@ -1,3 +1,5 @@
+**English** | [Português](pt-BR/references.md)
+
 # Sources: GRARED
 
 Each source is here because it supports a choice in this repository. All were checked on 26 December 2026. For papers and the book, title, authors, year and DOI were confirmed in the Crossref record, not in the full text.

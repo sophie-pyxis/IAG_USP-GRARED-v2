@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 558" width="760" role="img" aria-labelledby="table_end-t table_end-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="table_end-t">Past the end of its table, version 2.0.0 used an invented factor: about 3.4 mGal off, without a word</title>
-<desc id="table_end-d">Before: reading 7050 of meter 257 took the placeholder factor 1.0 and gave 7,533.58 mGal. The last measured factor would give 7,536.98. Now the reading is refused.</desc>
+<title id="table_end-t">Depois do fim da tabela, a versão 2.0.0 usava um fator inventado: cerca de 3,4 mGal de erro, sem avisar</title>
+<desc id="table_end-d">Antes: a leitura 7050 do gravímetro 257 usava o fator provisório 1,0 e dava 7.533,58 mGal. O último fator medido daria 7.536,98. Agora a leitura é recusada.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,8 +10,8 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="558" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Past the end of its table, version 2.0.0 used an invented factor: about 3.4 mGal</text>
-<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">off, without a word</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Depois do fim da tabela, a versão 2.0.0 usava um fator inventado: cerca de 3,4</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">mGal de erro, sem avisar</text>
 <g transform="translate(0 78)">
 <path d="M230 32L190 32L190 122" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
 <path d="M0 0L-10 -5L-10 5z" transform="translate(190 122) rotate(90)" fill="#a9bdd3"/>
@@ -36,62 +36,62 @@
 <rect x="230" y="0" width="300" height="64" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
 <rect x="236" y="10" width="4" height="44" rx="2" fill="#fb923c"/>
 </g>
-<text x="250" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Reading 7050</text>
-<text x="250" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">meter 257, table ends at 7000</text>
+<text x="250" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Leitura 7050</text>
+<text x="250" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">gravímetro 257, tabela até 7000</text>
 <path transform="translate(499 10) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:0.9s">
 <rect x="30" y="122" width="320" height="74" rx="12" fill="#14181b"/>
 <rect x="30" y="122" width="320" height="74" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
 <rect x="36" y="132" width="4" height="54" rx="2" fill="#f87171"/>
 </g>
-<text x="50" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Version 2.0.0</text>
-<text x="50" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">last row has factor 1.0, only a placeholder</text>
+<text x="50" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Versão 2.0.0</text>
+<text x="50" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">a última linha tem fator 1,0, só provisório</text>
 <path transform="translate(319 132) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.35s">
 <rect x="410" y="122" width="320" height="74" rx="12" fill="#14181b"/>
 <rect x="410" y="122" width="320" height="74" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
 <rect x="416" y="132" width="4" height="54" rx="2" fill="#bef264"/>
 </g>
-<text x="430" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Version 2.1.0</text>
-<text x="430" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">no measured factor, no number</text>
+<text x="430" y="155" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Versão 2.1.0</text>
+<text x="430" y="174" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">sem fator medido, sem número</text>
 <path transform="translate(699 132) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.8s">
 <rect x="30" y="244" width="320" height="64" rx="12" fill="#14181b"/>
 <rect x="30" y="244" width="320" height="64" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
 <rect x="36" y="254" width="4" height="44" rx="2" fill="#38bdf8"/>
 </g>
-<text x="50" y="272" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">7,533.58 mGal</text>
-<text x="50" y="291" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">looks like any other result</text>
+<text x="50" y="272" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">7.533,58 mGal</text>
+<text x="50" y="291" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">parece um resultado como os outros</text>
 <path transform="translate(319 254) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.25s">
 <rect x="410" y="244" width="320" height="64" rx="12" fill="#14181b"/>
 <rect x="410" y="244" width="320" height="64" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
 <rect x="416" y="254" width="4" height="44" rx="2" fill="#facc15"/>
 </g>
-<text x="430" y="272" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Refused, with its line</text>
-<text x="430" y="291" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">outside the calibration range</text>
+<text x="430" y="272" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Recusada, com a linha</text>
+<text x="430" y="291" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">fora da faixa de calibração</text>
 <path transform="translate(699 254) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.7s">
 <rect x="30" y="356" width="320" height="64" rx="12" fill="#14181b"/>
 <rect x="30" y="356" width="320" height="64" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
 <rect x="36" y="366" width="4" height="44" rx="2" fill="#f87171"/>
 </g>
-<text x="50" y="384" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">A step in the map</text>
-<text x="50" y="403" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">7,536.98 with the last factor</text>
+<text x="50" y="384" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Um degrau no mapa</text>
+<text x="50" y="403" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">7.536,98 com o último fator</text>
 <path transform="translate(319 366) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:3.15s">
 <rect x="410" y="356" width="320" height="64" rx="12" fill="#14181b"/>
 <rect x="410" y="356" width="320" height="64" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
 <rect x="416" y="366" width="4" height="44" rx="2" fill="#c084fc"/>
 </g>
-<text x="430" y="384" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Ask for the maker&#x27;s sheet</text>
-<text x="430" y="403" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">it may have more rows</text>
+<text x="430" y="384" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Peça a folha do fabricante</text>
+<text x="430" y="403" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">ela pode ter mais linhas</text>
 <path transform="translate(699 366) scale(.85)" d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="197" y="210" width="79.08" height="20" rx="6" fill="#0b0d0e"/>
-<text x="236.54" y="224.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no warning</text>
+<rect x="197" y="210" width="97.15" height="20" rx="6" fill="#0b0d0e"/>
+<text x="245.575" y="224.5" font-size="13" fill="#f2f4f3" text-anchor="middle">nenhum aviso</text>
 <rect x="577" y="210" width="85.97" height="20" rx="6" fill="#0b0d0e"/>
 <text x="619.985" y="224.5" font-size="13" fill="#f2f4f3" text-anchor="middle">SurveyError</text>
 </g>
 <line x1="20" y1="522" x2="740" y2="522" stroke="#2a3036"/>
-<text x="20" y="542" font-size="13" fill="#b9c3ca">Failure and recovery. Follow a reading of 7050 on both sides. The table of every meter ends at 7000.</text>
+<text x="20" y="542" font-size="13" fill="#b9c3ca">Falha e recuperação. Siga uma leitura de 7050 nos dois lados. A tabela de todo gravímetro termina em 7000.</text>
 </svg>

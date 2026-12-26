@@ -1,3 +1,5 @@
+**English** | [Português](README.pt-BR.md)
+
 ![A gravity meter on a hill at night: the Moon pulls at the reading, and a heavy body hides under the rock](docs/img/hero.svg)
 
 # GRARED

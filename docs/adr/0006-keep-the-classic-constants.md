@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0006-keep-the-classic-constants.md)
+
 # 0006: Keep the classic constants and say what they cost
 
 **Status:** accepted | **Architect:** Sophie Pyxis

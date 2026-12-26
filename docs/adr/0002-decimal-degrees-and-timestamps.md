@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0002-decimal-degrees-and-timestamps.md)
+
 # 0002: Decimal degrees and full timestamps
 
 **Status:** accepted | **Architect:** Sophie Pyxis

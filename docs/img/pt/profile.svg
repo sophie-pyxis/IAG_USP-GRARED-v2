@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" width="760" role="img" aria-labelledby="profile-t profile-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="profile-t">Free air climbs with the hill and Bouguer falls, as over a mountain with a deep and light root</title>
-<desc id="profile-d">Free-air anomaly from -17 to 139 mGal, Bouguer anomaly from -20 to -135 mGal, between 25 and 2,455 m.</desc>
+<title id="profile-t">O ar livre sobe com o morro e a Bouguer desce, como sobre uma montanha de raiz funda e leve</title>
+<desc id="profile-d">Anomalia ar-livre de -17 a 139 mGal, anomalia Bouguer de -20 a -135 mGal, entre 25 e 2.455 m.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,8 +10,8 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="506" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Free air climbs with the hill and Bouguer falls, as over a mountain with a deep</text>
-<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">and light root</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O ar livre sobe com o morro e a Bouguer desce, como sobre uma montanha de</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">raiz funda e leve</text>
 <g transform="translate(0 78)">
 <line x1="70" y1="290" x2="730" y2="290" stroke="#2a3036"/>
 <line x1="70" y1="248.333" x2="730" y2="248.333" stroke="#2a3036"/>
@@ -33,8 +33,8 @@
 <text x="466" y="310" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">1.500</text>
 <text x="598" y="310" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">2.000</text>
 <text x="730" y="310" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">2.500</text>
-<text x="400" y="332" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">height of the station, m</text>
-<text x="30" y="28" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">anomaly, mGal</text>
+<text x="400" y="332" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">altitude da estação, m</text>
+<text x="30" y="28" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">anomalia, mGal</text>
 <path d="M76.6 179.3L196.7 198.3L400.0 146.9L512.2 114.2L718.1 48.9" fill="none" stroke="#6ee7b7" stroke-width="2.6"/>
 <circle class="dot" r="4.2" fill="#6ee7b7" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M76.6 179.3L196.7 198.3L400.0 146.9L512.2 114.2L718.1 48.9"/></circle>
 <circle cx="76.6" cy="179.3" r="5" fill="#0b0d0e" stroke="#6ee7b7" stroke-width="2.4"/>
@@ -49,10 +49,10 @@
 <circle cx="400.0" cy="263.5" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
 <circle cx="512.2" cy="270.4" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
 <circle cx="718.1" cy="277.9" r="5" fill="#0b0d0e" stroke="#facc15" stroke-width="2.4"/>
-<text x="430" y="100" font-size="14" font-weight="700" fill="#6ee7b7" text-anchor="start">free air</text>
+<text x="430" y="100" font-size="14" font-weight="700" fill="#6ee7b7" text-anchor="start">ar livre</text>
 <text x="430" y="250" font-size="14" font-weight="700" fill="#facc15" text-anchor="start">Bouguer</text>
 </g>
 <line x1="20" y1="452" x2="740" y2="452" stroke="#2a3036"/>
-<text x="20" y="472" font-size="13" fill="#b9c3ca">Chart of measured results. Each ring is a station on the way up. Mint is the free-air anomaly, gold is the simple</text>
-<text x="20" y="490" font-size="13" fill="#b9c3ca">Bouguer anomaly.</text>
+<text x="20" y="472" font-size="13" fill="#b9c3ca">Gráfico de resultados medidos. Cada anel é uma estação na subida. Verde é a anomalia ar-livre, dourado é a</text>
+<text x="20" y="490" font-size="13" fill="#b9c3ca">anomalia Bouguer simples.</text>
 </svg>

@@ -1,3 +1,5 @@
+**English** | [Português](pt-BR/mentoring.md)
+
 # Mentoring guide: GRARED
 
 Read the README first, answer alone, then compare with the decision records.

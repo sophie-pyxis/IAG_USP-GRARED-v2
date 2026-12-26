@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0003-refuse-bad-loops.md)
+
 # 0003: Refuse a loop that does not close
 
 **Status:** accepted | **Architect:** Sophie Pyxis

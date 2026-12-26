@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0007-uncertainty-by-propagation.md)
+
 # 0007: Give every anomaly an uncertainty, by propagation
 
 **Status:** accepted | **Architect:** Sophie Pyxis

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 598" width="760" role="img" aria-labelledby="hero-t hero-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="hero-t">The Moon moves the reading and the rock hides under the hill: only one of them is geology</title>
-<desc id="hero-d">Night over a hill of layered rock. A gravity meter on a tripod stands at the top beside a geophysicist with a headlamp. Curved lines rise from the ground to a large Moon. A heavy red body glows deep under the hill.</desc>
+<title id="hero-t">A Lua mexe na leitura e a rocha se esconde sob o morro: só uma das duas é geologia</title>
+<desc id="hero-d">Noite sobre um morro de rocha em camadas. No topo, um gravímetro em seu tripé, ao lado de uma geofísica com lanterna na cabeça. Linhas curvas sobem do chão até uma Lua grande. Um corpo vermelho e denso brilha no fundo do morro.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,8 +10,8 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="598" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The Moon moves the reading and the rock hides under the hill: only one of</text>
-<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">them is geology</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">A Lua mexe na leitura e a rocha se esconde sob o morro: só uma das duas é</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">geologia</text>
 <g transform="translate(0 78)">
 <defs><linearGradient id="hero-sky" x2="0" y2="1"><stop stop-color="#050816"/><stop offset="1" stop-color="#24386a"/></linearGradient><linearGradient id="hero-moon" x2="0" y2="1"><stop stop-color="#fff7d6"/><stop offset="1" stop-color="#e8cf8a"/></linearGradient><linearGradient id="hero-body" x2="0" y2="1"><stop stop-color="#fb7185"/><stop offset="1" stop-color="#9f3450"/></linearGradient><clipPath id="hero-clip"><rect x="12" y="0" width="736" height="466" rx="16"/></clipPath></defs><g clip-path="url(#hero-clip)">
 <rect x="12" width="736" height="466" fill="url(#hero-sky)"/>
@@ -223,5 +223,5 @@
 </g>
 </g>
 <line x1="20" y1="562" x2="740" y2="562" stroke="#2a3036"/>
-<text x="20" y="582" font-size="13" fill="#b9c3ca">Scene. Yellow lights follow the pull of the Moon. The red body is the heavy rock that the survey looks for.</text>
+<text x="20" y="582" font-size="13" fill="#b9c3ca">Cena. As luzes amarelas seguem a atração da Lua. O corpo vermelho é a rocha densa que o levantamento procura.</text>
 </svg>

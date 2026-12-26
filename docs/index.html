@@ -1601,6 +1601,7 @@ footer { margin-block: 5rem 3rem; color: var(--soft); border-top: 1px solid var(
       `<path d="M173 ${top}l7 -10 7 10M174 ${top - 20}h12v10h-12z" fill="#0b0d0e" stroke="#6ee7b7" stroke-width="2"/>`,
       // The words repeat what the picture shows.
       `<text x="12" y="22" fill="#f2f4f3" font-size="14">${words}</text>`,
+      // One text for the browser, without commas between the parts.
     ].join("");
     // Screen readers get the same sentence.
     find("sky").setAttribute("aria-label", `${say("Station at", "Estação a")} ${nice(input.alt, 0)} m. ${words}.`);

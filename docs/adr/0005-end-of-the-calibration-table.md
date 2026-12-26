@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0005-end-of-the-calibration-table.md)
+
 # 0005: Stop at the end of the calibration table
 
 **Status:** accepted | **Architect:** Sophie Pyxis

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 522" width="760" role="img" aria-labelledby="context-t context-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="context-t">One file goes in, one table comes out, and nothing leaves the computer</title>
-<desc id="context-d">A geophysicist gives a survey file and parameters to GRARED and receives a table. The calibration tables of 14 meters are inside the package. Maps are drawn in another program.</desc>
+<title id="context-t">Entra um arquivo, sai uma tabela, e nada deixa o computador</title>
+<desc id="context-d">Uma geofísica entrega ao GRARED o arquivo do levantamento e os parâmetros, e recebe uma tabela. As tabelas de calibração de 14 gravímetros estão dentro do pacote. Os mapas são feitos em outro programa.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="522" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">One file goes in, one table comes out, and nothing leaves the computer</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Entra um arquivo, sai uma tabela, e nada deixa o computador</text>
 <g transform="translate(0 54)">
 <rect x="20" y="110" width="720" height="170" rx="16" fill="#a1a1aa" fill-opacity="0.05" stroke="#a1a1aa" stroke-opacity="0.55" stroke-dasharray="5 5"/>
 <path d="M380 64L380 160" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
@@ -25,14 +25,14 @@
 <path d="M380 244L380 330" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
 <path d="M0 0L-10 -5L-10 5z" transform="translate(380 330) rotate(90)" fill="#a9bdd3"/>
 <circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M380 244L380 330"/></circle>
-<text x="36" y="134" font-size="13.5" font-weight="700" fill="#a1a1aa" text-anchor="start">Your computer, no network</text>
+<text x="36" y="134" font-size="13.5" font-weight="700" fill="#a1a1aa" text-anchor="start">Seu computador, sem rede</text>
 <g class="wave" style="animation-delay:0.45s">
 <rect x="260" y="0" width="240" height="64" rx="12" fill="#14181b"/>
 <rect x="260" y="0" width="240" height="64" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
 <rect x="266" y="10" width="4" height="44" rx="2" fill="#f472b6"/>
 </g>
-<text x="280" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Geophysicist</text>
-<text x="280" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">knows the base and the clock</text>
+<text x="280" y="28" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Geofísica</text>
+<text x="280" y="47" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">conhece a base e o relógio</text>
 <path transform="translate(469 10) scale(.85)" d="M12 4a4 4 0 1 0 .01 0M4 21c0-5 4-7 8-7s8 2 8 7" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:0.9s">
 <rect x="260" y="160" width="240" height="84" rx="12" fill="#14181b"/>
@@ -40,39 +40,40 @@
 <rect x="266" y="170" width="4" height="64" rx="2" fill="#6ee7b7"/>
 </g>
 <text x="280" y="189.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">GRARED</text>
-<text x="280" y="208.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">command line and Python</text>
-<text x="280" y="225.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">function</text>
+<text x="280" y="208.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">linha de comando e função</text>
+<text x="280" y="225.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">Python</text>
 <path transform="translate(469 170) scale(.85)" d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.35s">
 <rect x="40" y="166" width="150" height="72" rx="12" fill="#14181b"/>
 <rect x="40" y="166" width="150" height="72" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
 <rect x="46" y="176" width="4" height="52" rx="2" fill="#fb923c"/>
 </g>
-<text x="60" y="198" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Survey file</text>
-<text x="60" y="217" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">CSV</text>
+<text x="60" y="188.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Arquivo de</text>
+<text x="60" y="207.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">campo</text>
+<text x="60" y="226.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">CSV</text>
 <path transform="translate(159 176) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:1.8s">
 <rect x="570" y="166" width="150" height="72" rx="12" fill="#14181b"/>
 <rect x="570" y="166" width="150" height="72" rx="12" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-width="1.4"/>
 <rect x="576" y="176" width="4" height="52" rx="2" fill="#38bdf8"/>
 </g>
-<text x="590" y="198" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">14 tables</text>
-<text x="590" y="217" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">one per meter</text>
+<text x="590" y="198" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">14 tabelas</text>
+<text x="590" y="217" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">uma por aparelho</text>
 <path transform="translate(689 176) scale(.85)" d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="wave" style="animation-delay:2.25s">
 <rect x="260" y="330" width="240" height="64" rx="12" fill="#14181b"/>
 <rect x="260" y="330" width="240" height="64" rx="12" fill="#a1a1aa" fill-opacity="0.13" stroke="#a1a1aa" stroke-width="1.4"/>
 <rect x="266" y="340" width="4" height="44" rx="2" fill="#a1a1aa"/>
 </g>
-<text x="280" y="358" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Map or model</text>
-<text x="280" y="377" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">another program</text>
+<text x="280" y="358" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Mapa ou modelo</text>
+<text x="280" y="377" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">outro programa</text>
 <path transform="translate(469 340) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="387" y="74" width="173.33" height="20" rx="6" fill="#0b0d0e"/>
-<text x="473.665" y="88.5" font-size="13" fill="#f2f4f3" text-anchor="middle">meter, gravity, UTC offset</text>
-<rect x="387" y="297" width="42.55" height="20" rx="6" fill="#0b0d0e"/>
-<text x="408.275" y="311.5" font-size="13" fill="#f2f4f3" text-anchor="middle">table</text>
+<rect x="387" y="74" width="168" height="20" rx="6" fill="#0b0d0e"/>
+<text x="471" y="88.5" font-size="13" fill="#f2f4f3" text-anchor="middle">aparelho, gravidade, fuso</text>
+<rect x="387" y="297" width="49.96" height="20" rx="6" fill="#0b0d0e"/>
+<text x="411.98" y="311.5" font-size="13" fill="#f2f4f3" text-anchor="middle">tabela</text>
 </g>
 <line x1="20" y1="468" x2="740" y2="468" stroke="#2a3036"/>
-<text x="20" y="488" font-size="13" fill="#b9c3ca">Context (C4, level 1). Pink is a person, orange comes from the field, mint is this package, blue holds data, grey is</text>
-<text x="20" y="506" font-size="13" fill="#b9c3ca">outside.</text>
+<text x="20" y="488" font-size="13" fill="#b9c3ca">Contexto (C4, nível 1). Rosa é uma pessoa, laranja vem do campo, verde é este pacote, azul guarda dados, cinza</text>
+<text x="20" y="506" font-size="13" fill="#b9c3ca">fica fora.</text>
 </svg>

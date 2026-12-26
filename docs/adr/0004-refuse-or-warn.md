@@ -1,3 +1,5 @@
+**English** | [Português](../pt-BR/adr/0004-refuse-or-warn.md)
+
 # 0004: Refuse the impossible, warn about the unlikely
 
 **Status:** accepted | **Architect:** Sophie Pyxis
