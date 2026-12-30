@@ -226,9 +226,9 @@
       // The Moon itself, over or under the ground.
       `<circle cx="${moonX}" cy="${moonY}" r="11" fill="#fde68a" opacity="${glow}"/>`,
       // The meter stands on its tripod at the top.
-      `<path d="M173 ${top}l7 -10 7 10M174 ${top - 20}h12v10h-12z" fill="#0b0d0e" stroke="#6ee7b7" stroke-width="2"/>`,
+      `<path d="M173 ${top}l7 -10 7 10M174 ${top - 20}h12v10h-12z" fill="#0b0a09" stroke="#6ee7b7" stroke-width="2"/>`,
       // The words repeat what the picture shows.
-      `<text x="12" y="22" fill="#f2f4f3" font-size="14">${words}</text>`,
+      `<text x="12" y="22" fill="#faf6f1" font-size="14">${words}</text>`,
       // One text for the browser, without commas between the parts.
     ].join("");
     // Screen readers get the same sentence.

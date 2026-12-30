@@ -7,10 +7,12 @@
 Redução de levantamentos gravimétricos relativos, da leitura do gravímetro à anomalia Bouguer.
 
 <!-- portfolio:top -->
-[![Página interativa](https://img.shields.io/badge/P%C3%A1gina%20interativa-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/pt/)
-[![In English](https://img.shields.io/badge/In%20English-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/)
-[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/IAG_USP-GRARED-v2/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=14181b)](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2/actions/workflows/ci.yml)
-[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a%20MIT-14181b?style=for-the-badge)](LICENSE)
+[![Página interativa](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/pagina-interativa.svg)](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/pt/)
+[![In English](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/in-english.svg)](https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/)
+[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/IAG_USP-GRARED-v2/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=0b0a09)](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2/actions/workflows/ci.yml)
+[![Licença MIT](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/licenca-mit.svg)](LICENSE)
+
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 <!-- /portfolio:top -->
 
 > **Projeto de pesquisa.** Começou como projeto de pesquisa de graduação (PIBIC e PUB) no Laboratório de Métodos Potenciais, IAG-USP, e foi reconstruído em 2026 como um pacote testado. Tenho 12+ anos em dados, incluindo pesquisa, e já liderei e contratei times de dados.
@@ -142,6 +144,8 @@ Maior erro na anomalia Bouguer do exemplo, com um erro de cada vez:
 | [Fontes](docs/pt-BR/references.md) | Artigos, uma dissertação, normas e manuais por trás das escolhas |
 
 <!-- portfolio:bottom -->
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
+
 ## Mais deste portfólio
 
 <table><tr>
