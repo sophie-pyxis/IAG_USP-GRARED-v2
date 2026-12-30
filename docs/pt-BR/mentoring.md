@@ -30,3 +30,19 @@ Leia primeiro o README, responda por conta própria e depois compare com os regi
 | Quem é dono das tabelas de calibração? | Uma pessoa responsável no laboratório, uma fonte para cada número, versões e uma regra para as dúvidas |
 | Para onde vai o próximo mês de trabalho: modelo de maré, posicionamento ou densidade? | O balanço de incertezas: 0,0061, 0,0983 e 10,2914 mGal no cume. Depois, a pergunta que o mapa precisa responder |
 | Como outro laboratório repetiria este trabalho daqui a dez anos? | Versões travadas, dados ao lado do código, resultados que um comando escreve de novo e limites à vista |
+
+## A mesma ideia em outros repositórios
+
+Leia as duas decisões lado a lado. A ideia é a mesma, e os motivos não.
+
+| Ideia | Aqui | Lá |
+|---|---|---|
+| Parar, ou seguir com uma marca | [0004](adr/0004-refuse-or-warn.md) | [Lakehouse de bebidas: julgar o lote e cada grupo](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/docs/pt-BR/adr/0008-judge-batch-and-group.md) |
+| Provar com uma fonte publicada | [0005](adr/0005-end-of-the-calibration-table.md) | [Desmatamento: um código de projeção publicado e uma checagem de lugar](https://github.com/sophie-pyxis/case-deforestation-monitoring/blob/main/docs/pt-BR/adr/0004-published-projection-code.md) |
+| Um padrão muda a partir de um dia | [0006](adr/0006-keep-the-classic-constants.md) | [ADR Hub: aprovação e efeito são duas datas](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/adr/0008-two-dates.md) |
+
+**Compare.** Escreva a mudança para o padrão mais novo como uma decisão com data de início, como faz o ADR Hub. Que mapas você calcularia de novo, e quais deixaria?
+
+Que nível cada decisão teria na sua empresa, e quem aprovaria? O [guia de decisão](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/decision-guide.md) do ADR Hub ajuda a responder.
+
+O curso gratuito [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/pt/#casos) mostra as aulas que usam este repositório.

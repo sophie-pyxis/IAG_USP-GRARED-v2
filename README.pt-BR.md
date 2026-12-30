@@ -138,7 +138,7 @@ Maior erro na anomalia Bouguer do exemplo, com um erro de cada vez:
 |---|---|
 | [Arquitetura](docs/pt-BR/architecture.md) | Visões por leitor, a física passo a passo, atributos de qualidade com evidência |
 | [Decisões](docs/pt-BR/adr) | Contexto, decisão, opções recusadas e consequências |
-| [Guia de mentoria](docs/pt-BR/mentoring.md) | Perguntas para engenharia e arquitetura |
+| [Guia de mentoria](docs/pt-BR/mentoring.md) | Perguntas para engenharia e arquitetura, e as mesmas ideias em outros repositórios |
 | [Fontes](docs/pt-BR/references.md) | Artigos, uma dissertação, normas e manuais por trás das escolhas |
 
 <!-- portfolio:bottom -->

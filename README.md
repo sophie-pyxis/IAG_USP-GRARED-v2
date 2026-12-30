@@ -138,7 +138,7 @@ Largest error in the Bouguer anomaly of the example, for one mistake at a time:
 |---|---|
 | [Architecture](docs/architecture.md) | Views by reader, the physics step by step, quality attributes with evidence |
 | [Decisions](docs/adr) | Context, decision, options refused and consequences |
-| [Mentoring guide](docs/mentoring.md) | Questions for engineers and architects |
+| [Mentoring guide](docs/mentoring.md) | Questions for engineers and architects, and the same ideas in other repositories |
 | [Sources](docs/references.md) | Papers, a dissertation, standards and manuals behind the choices |
 
 <!-- portfolio:bottom -->
