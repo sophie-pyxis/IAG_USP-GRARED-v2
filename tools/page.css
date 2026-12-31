@@ -38,7 +38,7 @@ strong, b { color: var(--ink); font-weight: 700; }
 /* The bar stays in sight: name, sections, language and motion. */
 .top { position: sticky; top: 0; z-index: 7; display: flex; align-items: center; gap: .4rem .6rem; padding: .5rem clamp(1.1rem, 3vw, 1.9rem); background: rgb(11 10 9 / .92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--hair); }
 /* The name leads to the site with all projects. */
-.brand { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; margin-right: auto; font: 600 1.35rem/1 var(--serif); color: var(--ink); text-decoration: none; white-space: nowrap; }
+.brand { flex: none; display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; margin-right: auto; font: 600 1.35rem/1 var(--serif); color: var(--ink); text-decoration: none; white-space: nowrap; }
 /* The mark is a wind rose, drawn with lines. */
 .brand svg { width: 1.75rem; height: 1.75rem; flex: none; fill: none; stroke: #fb8b3c; stroke-width: 1.3; stroke-linejoin: round; }
 /* The sections scroll sideways when they do not fit, and fade at the end to show that there is more. */
@@ -49,6 +49,8 @@ nav a, #language { display: inline-flex; align-items: center; min-height: 44px; 
 nav a[aria-current] { color: var(--ink); box-shadow: inset 0 -2px var(--copper); }
 /* Buttons and fields share one look: a hairline and a dark ground. */
 button, input, select, .button { font: inherit; color: var(--ink); background: rgb(249 115 22 / .04); border: 1px solid var(--edge); border-radius: 4px; padding: .55rem 1.1rem; min-height: 44px; }
+/* A long choice must not push a field out of its card. */
+select, input, textarea { max-width: 100%; }
 /* The list of a select opens on a solid ground. */
 select, option { background: var(--panel); }
 /* The pointer says that it can be pressed. */
